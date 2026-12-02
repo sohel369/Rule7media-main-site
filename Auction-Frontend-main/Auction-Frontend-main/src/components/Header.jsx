@@ -268,14 +268,35 @@ if (isAffiliatePage) {
     });
   }, [location]);
 
+  const reduxSubStatus = useSelector(
+    (state) => state.subscription?.subscriptionStatus?.status
+  );
+
   const isSubscriptionActive = () => {
     const currentUser = user || logInUser;
     if (!currentUser) return false;
-    const status = currentUser?.subscription?.status?.toLowerCase()?.trim();
-    return status === "active";
+    if (currentUser?.userType?.toLowerCase() === "admin") return true;
+    const status = (reduxSubStatus || currentUser?.subscription?.status || "")
+      .toLowerCase()
+      .trim();
+    return status === "active" || status === "trialing";
   };
 
   const hasActiveSubscription = isSubscriptionActive();
+
+  const getDashboardOrCheckoutPath = () => {
+    const currentUser = user || logInUser;
+    if (!currentUser) return "/login";
+    if (currentUser?.userType?.toLowerCase() === "admin") return "/admin/users";
+    if (hasActiveSubscription) return "/user-profile/profile";
+    const role = (currentUser?.userType || "").toLowerCase();
+    if (role === "advertiser" || role === "buyer") return "/Billboard";
+    if (role === "fleetowner" || role === "seller") return "/fleetowner-subscription";
+    if (role === "wrapper") return "/wrapper-subscription";
+    return "/pricing";
+  };
+
+  const dashboardOrCheckoutPath = getDashboardOrCheckoutPath();
 
   const handleProfileIconClick = (e) => {
     // Prevent any default navigation
@@ -284,16 +305,9 @@ if (isAffiliatePage) {
 
     if (dashboardLoading) return;
 
-    const status = user?.subscription?.status?.toLowerCase()?.trim();
-    const isActive = status === "active";
-
-    if (isActive) {
-      setDashboardLoading(true);
-      navigate("/user-profile/profile");
-      setDashboardLoading(false);
-    } else {
-      navigate("/subscriberonly");
-    }
+    setDashboardLoading(true);
+    navigate(dashboardOrCheckoutPath);
+    setDashboardLoading(false);
   };
   const logoutHandle = () => {
     dispatch(logout());
@@ -612,11 +626,11 @@ if (isAffiliatePage) {
                 ) : (
                   <div className="flex items-center gap-2">
                     <Link
-                      to="/user-profile/profile"
+                      to={dashboardOrCheckoutPath}
                       className="ml-3 px-3.5 py-1.5 bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white text-xs md:text-sm font-bold rounded-xl shadow-md transition-all flex items-center gap-1.5 uppercase tracking-wider shrink-0"
                     >
                       <FaUser size={13} />
-                      <span>Dashboard</span>
+                      <span>{hasActiveSubscription ? "Dashboard" : "Subscribe"}</span>
                     </Link>
                     <button
                       onClick={logoutHandle}
@@ -809,13 +823,13 @@ if (isAffiliatePage) {
                     </span>
                   )}
                 </Link>
-                {/* Prominent Dashboard Button */}
+                {/* Prominent Dashboard / Subscribe Button */}
                 <Link
-                  to="/user-profile/profile"
+                  to={dashboardOrCheckoutPath}
                   className="ml-3 px-3.5 py-1.5 bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white text-xs md:text-sm font-bold rounded-xl shadow-md hover:shadow-red-900/40 transition-all flex items-center gap-1.5 uppercase tracking-wider shrink-0"
                 >
                   <FaUser size={13} />
-                  <span>Dashboard</span>
+                  <span>{hasActiveSubscription ? "Dashboard" : "Complete Checkout"}</span>
                 </Link>
                 <div className="relative ml-4">
                   <button
@@ -836,11 +850,11 @@ if (isAffiliatePage) {
                   {sidebarOpen && (
                     <div className="absolute right-0 mt-2 w-56 bg-[#161B26] rounded-2xl shadow-2xl border border-slate-800 p-2 z-50">
                       <Link
-                        to="/user-profile/profile"
+                        to={dashboardOrCheckoutPath}
                         className="flex items-center gap-3 p-3 rounded-xl hover:bg-slate-800 text-sm font-semibold text-slate-300 hover:text-red-500"
                         onClick={() => setSidebarOpen(false)}
                       >
-                        <FaUser /> Dashboard / Profile
+                        <FaUser /> {hasActiveSubscription ? "Dashboard / Profile" : "Complete Subscription"}
                       </Link>
                       {user.userType === "seller" && (
                         <Link
@@ -1002,11 +1016,11 @@ if (isAffiliatePage) {
                 ) : (
                   <div className="flex flex-col gap-2 mt-4 px-4">
                     <Link
-                      to="/user-profile/profile"
+                      to={dashboardOrCheckoutPath}
                       onClick={() => setMobileMenuOpen(false)}
                       className="px-6 py-2.5 bg-gradient-to-r from-red-600 to-rose-600 text-white text-sm font-bold rounded-xl text-center flex items-center justify-center gap-2"
                     >
-                      <FaUser size={14} /> Go to Dashboard
+                      <FaUser size={14} /> {hasActiveSubscription ? "Go to Dashboard" : "Complete Checkout"}
                     </Link>
                     <button
                       onClick={() => {
@@ -1023,11 +1037,11 @@ if (isAffiliatePage) {
             ) : (
               <div className="flex flex-col space-y-2">
                 <Link
-                  to="/user-profile/profile"
+                  to={dashboardOrCheckoutPath}
                   className="flex items-center gap-2 px-4 py-3 bg-gradient-to-r from-red-600 to-rose-600 text-white font-bold rounded-xl shadow-md mx-2 text-sm uppercase tracking-wider"
                   onClick={() => setMobileMenuOpen(false)}
                 >
-                  <FaUser /> Go to Dashboard
+                  <FaUser /> {hasActiveSubscription ? "Go to Dashboard" : "Complete Checkout"}
                 </Link>
                 <Link
                   to="/"

@@ -20,13 +20,54 @@ const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
 
 const ADVERTISER_TYPES = ["advertiser", "buyer"]; 
 
-const getSuccessUrl = (userType, sessionIdPlaceholder, email) => {
+const normalizeFrontendUrl = (raw) => {
+  if (!raw || typeof raw !== "string") return "";
+  let trimmed = raw.trim().replace(/\/+$/, "");
+  if (!trimmed || trimmed === "undefined" || trimmed === "null") return "";
+  if (!/^https?:\/\//i.test(trimmed)) {
+    trimmed = `https://${trimmed}`;
+  }
+  try {
+    const parsed = new URL(trimmed);
+    return `${parsed.protocol}//${parsed.host}`;
+  } catch {
+    return "";
+  }
+};
+
+const resolveFrontendUrl = (req) => {
+  const originCandidate = normalizeFrontendUrl(
+    req?.headers?.origin || req?.headers?.referer
+  );
+  if (originCandidate) {
+    try {
+      const host = new URL(originCandidate).hostname.toLowerCase();
+      if (
+        host.endsWith("rule7media.com") ||
+        host.endsWith(".railway.app") ||
+        host === "localhost" ||
+        host === "127.0.0.1"
+      ) {
+        return originCandidate;
+      }
+    } catch {
+      // ignore invalid origin header
+    }
+  }
+  return (
+    normalizeFrontendUrl(process.env.FRONTEND_URL) ||
+    "https://www.rule7media.com"
+  );
+};
+
+const getSuccessUrl = (userType, sessionIdPlaceholder, email, frontendUrl) => {
+  const baseUrl = normalizeFrontendUrl(frontendUrl) || normalizeFrontendUrl(process.env.FRONTEND_URL) || "https://www.rule7media.com";
   const type   = userType?.toLowerCase() || "";
   const page   = ADVERTISER_TYPES.includes(type)
     ? "BuyerMarketSubsriptionPaymentSuccess"
     : "subscriptionpaymentsuccess";
-  return `${process.env.FRONTEND_URL}/${page}?session_id=${sessionIdPlaceholder}&email=${email}`;
-};  
+  return `${baseUrl}/${page}?session_id=${sessionIdPlaceholder}&email=${encodeURIComponent(email || "")}`;
+};
 
 
 export const notifyAdmin = async (req, res) => {
@@ -599,12 +640,15 @@ export const checkSubscriptionStatus = asyncHandler(async (req, res) => {
         try {
           const activeSubs = await stripe.subscriptions.list({
             customer: customerId,
-            status: "active",
-            limit: 1,
+            status: "all",
+            limit: 5,
           });
+          const liveSub = activeSubs.data.find(
+            (s) => s.status === "active" || s.status === "trialing"
+          );
 
-          if (activeSubs.data.length > 0) {
-            const activeSub = activeSubs.data[0];
+          if (liveSub) {
+            const activeSub = liveSub;
             stripeSubId = activeSub.id;
             const planDuration = parseInt(
               activeSub.metadata?.parsedPlanDuration || activeSub.metadata?.planDuration || 3
@@ -613,7 +657,7 @@ export const checkSubscriptionStatus = asyncHandler(async (req, res) => {
             await User.findByIdAndUpdate(userId, {
               $set: {
                 "subscription.stripeSubscriptionId": activeSub.id,
-                "subscription.status": "active",
+                "subscription.status": activeSub.status,
                 "subscription.durationMonths": planDuration,
                 "subscription.subscribedAt": new Date(activeSub.start_date * 1000),
               },
@@ -951,37 +995,55 @@ export const subscriptionCheckout = asyncHandler(async (req, res) => {
     });
   }
 
-  /* Find or create user */
-  let user = await User.findOne({ email });
+  /* Find or create user (prefer authenticated user, then case-insensitive email match) */
+  const cleanEmail = (email || "").trim();
+  const safeEmailRegex = cleanEmail.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  let user =
+    (req.user?._id ? await User.findById(req.user._id) : null) ||
+    (await User.findOne({ email: { $regex: new RegExp(`^${safeEmailRegex}$`, "i") } }));
   if (!user) {
-    user = await User.create({ email, userType: "guest", subscription: {} });
+    user = await User.create({ email: cleanEmail, userType: "guest", subscription: {} });
   }
 
   const userId    = user._id.toString();
   const userType  = user.userType?.toLowerCase() || "guest";
 
-  /* Stripe customer */
+  /* Stripe customer (self-heal if stored customer belongs to a different Stripe mode/key) */
   let stripeCustomerId = user.stripeCustomerId;
+  if (stripeCustomerId) {
+    try {
+      const existingCustomer = await stripe.customers.retrieve(stripeCustomerId);
+      if (!existingCustomer || existingCustomer.deleted) {
+        stripeCustomerId = null;
+      }
+    } catch (custErr) {
+      console.warn("Stored stripeCustomerId invalid in current Stripe mode, recreating:", custErr.message);
+      stripeCustomerId = null;
+    }
+  }
   if (!stripeCustomerId) {
-    const customer = await stripe.customers.create({ email: user.email, metadata: { userId } });
+    const customer = await stripe.customers.create({ email: user.email || cleanEmail, metadata: { userId } });
     stripeCustomerId = customer.id;
     await User.findByIdAndUpdate(userId, { stripeCustomerId });
   }
 
   /* Block double subscription */
-  const activeSubs = await stripe.subscriptions.list({
+  const existingSubs = await stripe.subscriptions.list({
     customer: stripeCustomerId,
-    status: "active",
+    status: "all",
+    limit: 5,
   });
-  if (activeSubs.data.length > 0) {
-    const activeSub = activeSubs.data[0];
+  const activeSub = existingSubs.data.find(
+    (s) => s.status === "active" || s.status === "trialing"
+  );
+  if (activeSub) {
     const planDuration = parseInt(
       activeSub.metadata?.parsedPlanDuration || activeSub.metadata?.planDuration || 3
     );
     await User.findByIdAndUpdate(userId, {
       $set: {
         "subscription.stripeSubscriptionId": activeSub.id,
-        "subscription.status": "active",
+        "subscription.status": activeSub.status,
         "subscription.durationMonths": planDuration,
         "subscription.subscribedAt": new Date(activeSub.start_date * 1000),
       },
@@ -1003,12 +1065,15 @@ export const subscriptionCheckout = asyncHandler(async (req, res) => {
     const discount  = priceObj.metadata.discount || "0%";
     const totalCost = (priceObj.unit_amount / 100) * parsedPlanDuration;
 
-    /* ── SUCCESS URL — advertiser vs everyone else ── */
+    /* ── SUCCESS & CANCEL URLs — always include explicit https:// scheme ── */
+    const frontendUrl = resolveFrontendUrl(req);
     const successUrl = getSuccessUrl(
       userType,
       "{CHECKOUT_SESSION_ID}",
-      email
+      user.email || cleanEmail,
+      frontendUrl
     );
+    const cancelUrl = `${frontendUrl}/subscription-cancel`;
 
     const session = await stripe.checkout.sessions.create({
       customer:              stripeCustomerId,
@@ -1016,7 +1081,7 @@ export const subscriptionCheckout = asyncHandler(async (req, res) => {
       line_items:            [{ price: priceId, quantity: 1 }],
       mode:                  "subscription",
       success_url:           successUrl,
-      cancel_url:            `${process.env.FRONTEND_URL}/subscription-cancel`,
+      cancel_url:            cancelUrl,
       subscription_data: {
         metadata: {
           userId,

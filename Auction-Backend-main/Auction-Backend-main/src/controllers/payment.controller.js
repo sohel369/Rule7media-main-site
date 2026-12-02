@@ -20,6 +20,46 @@ import sendPushNotification from "../firebase/firebaseAdmin.js";
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY || "");
 
+const normalizeFrontendUrl = (raw) => {
+  if (!raw || typeof raw !== "string") return "";
+  let trimmed = raw.trim().replace(/\/+$/, "");
+  if (!trimmed || trimmed === "undefined" || trimmed === "null") return "";
+  if (!/^https?:\/\//i.test(trimmed)) {
+    trimmed = `https://${trimmed}`;
+  }
+  try {
+    const parsed = new URL(trimmed);
+    return `${parsed.protocol}//${parsed.host}`;
+  } catch {
+    return "";
+  }
+};
+
+const resolveFrontendUrl = (req) => {
+  const originCandidate = normalizeFrontendUrl(
+    req?.headers?.origin || req?.headers?.referer
+  );
+  if (originCandidate) {
+    try {
+      const host = new URL(originCandidate).hostname.toLowerCase();
+      if (
+        host.endsWith("rule7media.com") ||
+        host.endsWith(".railway.app") ||
+        host === "localhost" ||
+        host === "127.0.0.1"
+      ) {
+        return originCandidate;
+      }
+    } catch {
+      // ignore invalid origin header
+    }
+  }
+  return (
+    normalizeFrontendUrl(process.env.FRONTEND_URL) ||
+    "https://www.rule7media.com"
+  );
+};
+
 // @desc Add payment method
 // @route POST /api/v1/payments/add-payment-method
 // @access Private
@@ -253,12 +293,8 @@ const paymentCheckout = asyncHandler(async (req, res) => {
       customer: stripeCustomer.StripeCustomerId,
       mode: "payment",
       payment_method_types: ["card"],
-      success_url: `${
-        process.env.FRONTEND_URL || "http://localhost:5173"
-      }/success/${req.body.sendProductData.id}`,
-      cancel_url: `${
-        process.env.FRONTEND_URL || "http://localhost:5173"
-      }/cancel`,
+      success_url: `${resolveFrontendUrl(req)}/success/${req.body.sendProductData.id}`,
+      cancel_url: `${resolveFrontendUrl(req)}/cancel`,
 
       // success_url: `https://www.rule7media.com/success/${req.body.sendProductData.id}`,
       // cancel_url: "https://www.rule7media.com/cancel",
@@ -434,12 +470,8 @@ const sellerPlanDuration = durationMap[sellerDuration];
         },
       ],
       mode: "payment",
-      success_url: `${
-        process.env.FRONTEND_URL || "http://localhost:5173"
-      }/order-success/${productId}?session_id={CHECKOUT_SESSION_ID}`,
-      cancel_url: `${
-        process.env.FRONTEND_URL || "http://localhost:5173"
-      }/payment-cancel`,
+      success_url: `${resolveFrontendUrl(req)}/order-success/${productId}?session_id={CHECKOUT_SESSION_ID}`,
+      cancel_url: `${resolveFrontendUrl(req)}/payment-cancel`,
       metadata: {
         userId: buyerId.toString(),
         address: JSON.stringify(address).substring(0, 500),
@@ -1385,12 +1417,8 @@ const sellerPlanDuration = durationMap[sellerDuration];
         },
       ],
       mode: "payment",
-      success_url: `${
-        process.env.FRONTEND_URL || "http://localhost:5173"
-      }/order-success/${auctionId}?session_id={CHECKOUT_SESSION_ID}`,
-      cancel_url: `${
-        process.env.FRONTEND_URL || "http://localhost:5173"
-      }/payment-cancel`,
+      success_url: `${resolveFrontendUrl(req)}/order-success/${auctionId}?session_id={CHECKOUT_SESSION_ID}`,
+      cancel_url: `${resolveFrontendUrl(req)}/payment-cancel`,
       metadata: {
         isAuction: "true",
         userId: buyerId.toString(),
@@ -1628,12 +1656,8 @@ if (buyerTotal > 999999.99) {
         },
       ],
       mode: "payment",
-      success_url: `${
-        process.env.FRONTEND_URL || "http://localhost:5173"
-      }/order-success/${fleetAuctionId}?session_id={CHECKOUT_SESSION_ID}`,
-      cancel_url: `${
-        process.env.FRONTEND_URL || "http://localhost:5173"
-      }/payment-cancel`,
+      success_url: `${resolveFrontendUrl(req)}/order-success/${fleetAuctionId}?session_id={CHECKOUT_SESSION_ID}`,
+      cancel_url: `${resolveFrontendUrl(req)}/payment-cancel`,
       metadata: {
         userId: buyerId.toString(),
         vehicleModel: vehicleModel || "Fleet Auction Item",

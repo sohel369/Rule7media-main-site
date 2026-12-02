@@ -5,8 +5,13 @@ import { useSelector, useDispatch } from "react-redux";
 import { checkSubscriptionStatus } from "../store/subscription/subscriptionSlice";
 
 const useAuth = () => {
-  const token = Cookies.get("JwtToken");
-  const user = JSON.parse(localStorage.getItem("user"));
+  const token = Cookies.get("JwtToken") || localStorage.getItem("token");
+  let user = null;
+  try {
+    user = JSON.parse(localStorage.getItem("user"));
+  } catch {
+    user = null;
+  }
 
   if (!token) {
     localStorage.removeItem("user");
@@ -14,6 +19,40 @@ const useAuth = () => {
 
   return { token, user };
 };
+
+const isSubscriptionValid = (status) => {
+  const normalized = (status || "").toLowerCase().trim();
+  return normalized === "active" || normalized === "trialing";
+};
+
+const getSubscriptionRedirect = (userType) => {
+  const role = (userType || "").toLowerCase();
+  if (role === "advertiser" || role === "buyer") return "/Billboard";
+  if (role === "fleetowner" || role === "seller") return "/fleetowner-subscription";
+  if (role === "wrapper") return "/wrapper-subscription";
+  return "/pricing";
+};
+
+const SUBSCRIPTION_FLOW_ROUTES = [
+  "/Billboard",
+  "/fleetowner-subscription",
+  "/wrapper-subscription",
+  "/pricing",
+  "/pricing-info",
+  "/subscription-checkout",
+  "/subscription-cancel",
+  "/subscriptionpaymentsuccess",
+  "/BuyerMarketSubsriptionPaymentSuccess",
+  "/SubsriptionPaymentSuccess",
+  "/subscriberonly",
+];
+
+const isSubscriptionFlowRoute = (pathname) =>
+  SUBSCRIPTION_FLOW_ROUTES.some(
+    (route) =>
+      pathname.toLowerCase() === route.toLowerCase() ||
+      pathname.toLowerCase().startsWith(`${route.toLowerCase()}/`)
+  );
 
 const PublicRoute = () => {
   const { token, user } = useAuth();
@@ -23,24 +62,12 @@ const PublicRoute = () => {
   const redirectPath = useMemo(() => {
     if (!token || !user) return null;
 
-    if (user.userType === "admin") return "/admin/users";
+    if (user.userType?.toLowerCase() === "admin") return "/admin/users";
 
     const status = user.subscription?.status;
-
-    if (user.userType === "advertiser" || user.userType === "buyer") {
-      return status === "active" ? "/user-profile/profile" : "/Billboard";
-    }
-    if (user.userType === "fleetOwner" || user.userType === "seller") {
-      return status === "active"
-        ? "/user-profile/profile"
-        : "/fleetowner-subscription";
-    }
-    if (user.userType === "wrapper") {
-      return status === "active"
-        ? "/user-profile/profile"
-        : "/wrapper-subscription";
-    }
-    return "/user-profile/profile";
+    return isSubscriptionValid(status)
+      ? "/user-profile/profile"
+      : getSubscriptionRedirect(user.userType);
   }, [token, user]);
 
   // Background verify (state update ke liye nahi, sirf localStorage sync ke liye)
@@ -64,7 +91,6 @@ const PublicRoute = () => {
 
 const Protected = () => {
   const { token, user } = useAuth();
-  const navigate = useNavigate();
   const location = useLocation();
   const dispatch = useDispatch();
   const subscriptionStatus = useSelector(
@@ -72,19 +98,24 @@ const Protected = () => {
   );
   const [statusChecked, setStatusChecked] = useState(false);
 
+  const isAdmin = user?.userType?.toLowerCase() === "admin";
+
   useEffect(() => {
     const checkStatus = async () => {
-      if (!token) return;
+      if (!token || !user || isAdmin) {
+        setStatusChecked(true);
+        return;
+      }
       try {
         await dispatch(checkSubscriptionStatus()).unwrap();
-        setStatusChecked(true);
       } catch (error) {
         console.error("checkSubscriptionStatus failed:", error);
+      } finally {
         setStatusChecked(true);
       }
     };
     checkStatus();
-  }, [dispatch, token]);
+  }, [dispatch, token, isAdmin]);
 
   useEffect(() => {
     if (subscriptionStatus && user) {
@@ -96,66 +127,32 @@ const Protected = () => {
     }
   }, [subscriptionStatus, user]);
 
-  useEffect(() => {
-    if (!statusChecked || !user) return;
-
-    // Dashboard and general pages that any logged-in user can access:
-    const ALLOWED_ALWAYS = [
-      "/user-profile",
-      "/notifications",
-      "/search",
-      "/Billboard",
-      "/fleetowner-subscription",
-      "/wrapper-subscription",
-      "/pricing",
-      "/pricing-info",
-    ];
-
-    if (
-      ALLOWED_ALWAYS.some(
-        (route) =>
-          location.pathname === route || location.pathname.startsWith(route)
-      )
-    ) {
-      return;
-    }
-
-    const effectiveStatus =
-      subscriptionStatus?.status || user.subscription?.status;
-
-    // Hard subscription lock - ONLY for users without active subscription
-    if (user.userType === "advertiser" || user.userType === "buyer") {
-      if (effectiveStatus !== "active") {
-        if (
-          location.pathname !== "/Billboard" &&
-          location.pathname !== "/pricing"
-        ) {
-          navigate("/Billboard", { replace: true });
-        }
-      }
-    } else if (user.userType === "fleetOwner" || user.userType === "seller") {
-      if (effectiveStatus !== "active") {
-        if (
-          location.pathname !== "/fleetowner-subscription" &&
-          location.pathname !== "/pricing"
-        ) {
-          navigate("/fleetowner-subscription", { replace: true });
-        }
-      }
-    } else if (user.userType === "wrapper") {
-      if (effectiveStatus !== "active") {
-        if (
-          location.pathname !== "/wrapper-subscription" &&
-          location.pathname !== "/pricing"
-        ) {
-          navigate("/wrapper-subscription", { replace: true });
-        }
-      }
-    }
-  }, [token, user, navigate, location, statusChecked, subscriptionStatus]);
-
   if (!token || !user) {
     return <Navigate to="/login" replace />;
+  }
+
+  if (isAdmin) {
+    return <Outlet />;
+  }
+
+  // Wait for live subscription verification before exposing protected dashboard routes
+  if (!statusChecked) {
+    return (
+      <div className="min-h-screen bg-[#020617] flex items-center justify-center">
+        <div className="text-center space-y-3">
+          <div className="animate-spin rounded-full h-10 w-10 border-2 border-slate-700 border-t-rose-500 mx-auto"></div>
+          <p className="text-slate-400 text-sm">Verifying subscription access...</p>
+        </div>
+      </div>
+    );
+  }
+
+  // Enforce active subscription (checkout completion) before accessing dashboard routes
+  const effectiveStatus =
+    subscriptionStatus?.status ?? user.subscription?.status;
+
+  if (!isSubscriptionValid(effectiveStatus) && !isSubscriptionFlowRoute(location.pathname)) {
+    return <Navigate to={getSubscriptionRedirect(user.userType)} replace />;
   }
 
   return <Outlet />;
@@ -164,7 +161,7 @@ const Protected = () => {
 const AdminProtected = () => {
   const { token, user } = useAuth();
 
-  if (!token || !user || user.userType !== "admin") {
+  if (!token || !user || user.userType?.toLowerCase() !== "admin") {
     return <Navigate to="/admin/login" replace />;
   }
 
@@ -173,7 +170,6 @@ const AdminProtected = () => {
 
 const SellerRoutes = () => {
   const { token, user } = useAuth();
-  const navigate = useNavigate();
   const location = useLocation();
   const dispatch = useDispatch();
   const subscriptionStatus = useSelector(
@@ -183,12 +179,15 @@ const SellerRoutes = () => {
 
   useEffect(() => {
     const checkStatus = async () => {
-      if (!token) return;
+      if (!token || !user) {
+        setStatusChecked(true);
+        return;
+      }
       try {
         await dispatch(checkSubscriptionStatus()).unwrap();
-        setStatusChecked(true);
       } catch (error) {
         console.error("checkSubscriptionStatus failed:", error);
+      } finally {
         setStatusChecked(true);
       }
     };
@@ -204,47 +203,6 @@ const SellerRoutes = () => {
       localStorage.setItem("user", JSON.stringify(updatedUser));
     }
   }, [subscriptionStatus, user]);
-
-  useEffect(() => {
-    if (!statusChecked || !user) return;
-
-    // Dashboard and general pages that any logged-in user can access:
-    const ALLOWED_ALWAYS = [
-      "/user-profile",
-      "/notifications",
-      "/search",
-      "/Billboard",
-      "/fleetowner-subscription",
-      "/wrapper-subscription",
-      "/pricing",
-      "/pricing-info",
-    ];
-
-    if (
-      ALLOWED_ALWAYS.some(
-        (route) =>
-          location.pathname === route || location.pathname.startsWith(route)
-      )
-    ) {
-      return;
-    }
-
-    const effectiveStatus =
-      subscriptionStatus?.status || user.subscription?.status;
-
-    if (user.userType !== "seller" && user.userType !== "fleetOwner") {
-      if (user.userType === "advertiser" || user.userType === "buyer") {
-        if (effectiveStatus !== "active") {
-          navigate("/Billboard", { replace: true });
-        } else {
-          navigate("/user-profile/profile", { replace: true });
-        }
-      } else {
-        navigate("/user-profile/profile", { replace: true });
-      }
-      return;
-    }
-  }, [token, user, navigate, location, statusChecked, subscriptionStatus]);
 
   if (
     !token ||
@@ -254,84 +212,28 @@ const SellerRoutes = () => {
     return <Navigate to="/login" replace />;
   }
 
+  if (!statusChecked) {
+    return (
+      <div className="min-h-screen bg-[#020617] flex items-center justify-center">
+        <div className="animate-spin rounded-full h-10 w-10 border-2 border-slate-700 border-t-rose-500"></div>
+      </div>
+    );
+  }
+
+  const effectiveStatus =
+    subscriptionStatus?.status ?? user.subscription?.status;
+
+  if (!isSubscriptionValid(effectiveStatus) && !isSubscriptionFlowRoute(location.pathname)) {
+    return <Navigate to={getSubscriptionRedirect(user.userType)} replace />;
+  }
+
   return <Outlet />;
 };
 
 const AdminRoutes = () => {
   const { token, user } = useAuth();
-  const navigate = useNavigate();
-  const dispatch = useDispatch();
-  const subscriptionStatus = useSelector(
-    (state) => state.subscription.subscriptionStatus,
-  );
-  const [statusChecked, setStatusChecked] = useState(false);
 
-  useEffect(() => {
-    const checkStatus = async () => {
-      if (!token) return;
-      try {
-        await dispatch(checkSubscriptionStatus()).unwrap();
-        setStatusChecked(true);
-      } catch (error) {
-        console.error("checkSubscriptionStatus failed:", error);
-        setStatusChecked(true);
-      }
-    };
-    checkStatus();
-  }, [dispatch, token]);
-
-  useEffect(() => {
-    if (subscriptionStatus && user) {
-      const updatedUser = {
-        ...user,
-        subscription: subscriptionStatus,
-      };
-      localStorage.setItem("user", JSON.stringify(updatedUser));
-    }
-  }, [subscriptionStatus, user]);
-
-  useEffect(() => {
-    if (!statusChecked || !user) return;
-
-    // Dashboard and general pages that any logged-in user can access:
-    const ALLOWED_ALWAYS = [
-      "/user-profile",
-      "/notifications",
-      "/search",
-      "/Billboard",
-      "/fleetowner-subscription",
-      "/wrapper-subscription",
-      "/pricing",
-      "/pricing-info",
-    ];
-
-    if (
-      ALLOWED_ALWAYS.some(
-        (route) =>
-          location.pathname === route || location.pathname.startsWith(route)
-      )
-    ) {
-      return;
-    }
-
-    const effectiveStatus =
-      subscriptionStatus?.status || user.subscription?.status;
-
-    if (user.userType !== "admin") {
-      if (user.userType === "advertiser" || user.userType === "buyer") {
-        if (effectiveStatus !== "active") {
-          navigate("/Billboard", { replace: true });
-        } else {
-          navigate("/user-profile/profile", { replace: true });
-        }
-      } else {
-        navigate("/user-profile/profile", { replace: true });
-      }
-      return;
-    }
-  }, [token, user, navigate, statusChecked, subscriptionStatus]);
-
-  if (!token || !user || user.userType !== "admin") {
+  if (!token || !user || user.userType?.toLowerCase() !== "admin") {
     return <Navigate to="/admin/login" replace />;
   }
 

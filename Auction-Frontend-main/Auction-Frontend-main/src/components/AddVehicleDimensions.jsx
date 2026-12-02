@@ -229,20 +229,91 @@ const AddVehicleDimensions = () => {
         .reverse() // Reverse to show latest first
         .filter((vehicle) => {
           if (!vehicle || typeof vehicle !== "object") return false;
-          if (!searchTerm) return true;
-          const searchLower = searchTerm.toLowerCase();
-          return (
-            // (vehicle.country || "").toLowerCase().includes(searchLower) ||
-            (vehicle.vehicle || "").toLowerCase().includes(searchLower) ||
-            (vehicle.model || "").toLowerCase().includes(searchLower) ||
-            (vehicle.manufacturer || "").toLowerCase().includes(searchLower) ||
-            (vehicle.registrationPlate || "")
-              .toLowerCase()
-              .includes(searchLower) ||
-            (vehicle.dailyMileage || "").toString().includes(searchLower)
-          );
+          if (!searchTerm.trim()) return true;
+          const tokens = searchTerm.toLowerCase().trim().split(/\s+/);
+          const haystack = [
+            vehicle.vehicle,
+            vehicle.model,
+            vehicle.manufacturer,
+            vehicle.registrationPlate,
+            vehicle.yearOfManufacture,
+            vehicle.dailyMileage,
+            vehicle.country,
+          ]
+            .filter(Boolean)
+            .join(" ")
+            .toLowerCase();
+          return tokens.every((tok) => haystack.includes(tok));
         })
     : [];
+
+  // Also search approved master vehicle catalog so fleet owners can immediately find and add vehicles
+  const filteredCatalogVehicles =
+    searchTerm.trim().length > 0 && Array.isArray(approvedVehicles)
+      ? approvedVehicles
+          .filter((vehicle) => {
+            if (!vehicle || typeof vehicle !== "object") return false;
+            const tokens = searchTerm.toLowerCase().trim().split(/\s+/);
+            const haystack = [
+              vehicle.manufacturer,
+              vehicle.vehicle,
+              vehicle.model,
+              vehicle.yearOfManufacture,
+              vehicle.country,
+            ]
+              .filter(Boolean)
+              .join(" ")
+              .toLowerCase();
+            return tokens.every((tok) => haystack.includes(tok));
+          })
+          .slice(0, 12)
+      : [];
+
+  const handleSelectCatalogVehicle = (catalogVehicle) => {
+    if (!catalogVehicle) return;
+    setIsEditMode(false);
+    clearImages();
+
+    const mfg = catalogVehicle.manufacturer || "";
+    const vType = catalogVehicle.vehicle || "";
+    const model = catalogVehicle.model || "";
+    const year = catalogVehicle.yearOfManufacture || "";
+
+    const mfgVehicles = approvedVehicles.filter((v) => v.manufacturer === mfg);
+    setFilteredVehicleTypes([...new Set(mfgVehicles.map((v) => v.vehicle))].sort());
+
+    const typeVehicles = mfgVehicles.filter((v) => v.vehicle === vType);
+    setFilteredModels([...new Set(typeVehicles.map((v) => v.model))].sort());
+
+    const modelVehicles = typeVehicles.filter((v) => v.model === model);
+    setFilteredYears([...new Set(modelVehicles.map((v) => v.yearOfManufacture))].sort());
+
+    setFormData({
+      _id: null,
+      country: catalogVehicle.country || "",
+      manufacturer: mfg,
+      vehicle: vType,
+      model,
+      yearOfManufacture: year,
+      registrationPlate: "",
+      dailyMileage: "",
+      dimensions: {
+        length: catalogVehicle.dimensions?.length || "",
+        width: catalogVehicle.dimensions?.width || "",
+        height: catalogVehicle.dimensions?.height || "",
+        wheelbase: catalogVehicle.dimensions?.wheelbase || "",
+        curbWeight: catalogVehicle.dimensions?.curbWeight || "",
+        engineSize: catalogVehicle.dimensions?.engineSize || "",
+        cabwidth: catalogVehicle.dimensions?.cabwidth || "",
+        cabheight: catalogVehicle.dimensions?.cabheight || "",
+        bonnetwidth: catalogVehicle.dimensions?.bonnetwidth || "",
+        bonnetLength: catalogVehicle.dimensions?.bonnetLength || "",
+      },
+    });
+    setAutoSelectedImages(catalogVehicle.images?.filter(Boolean) || []);
+    setShowModal(true);
+    toast.success("Vehicle loaded from catalog! Enter Registration Plate and Daily Kilometers to save.");
+  };
 
   const startIndex = (currentPage - 1) * itemsPerPage;
   const endIndex = startIndex + itemsPerPage;
@@ -618,7 +689,7 @@ const AddVehicleDimensions = () => {
           v.manufacturer === formData.manufacturer &&
           v.vehicle === formData.vehicle &&
           v.model === formData.model &&
-          v.yearOfManufacture === year,
+          String(v.yearOfManufacture) === String(year),
       );
 
       if (match) {
@@ -1582,17 +1653,17 @@ const AddVehicleDimensions = () => {
       </div>
       <div className="mb-6 flex flex-wrap items-center gap-4">
         {/* Search Input */}
-        <div className="relative flex-1 min-w-[180px] bg-theme-bg2">
+        <div className="relative flex-1 min-w-[220px] bg-theme-bg2">
           <FiSearch className="absolute left-3 top-1/2 transform -translate-y-1/2 text-white" />
           <input
             type="text"
-            placeholder="Search vehicles..."
+            placeholder="Search vehicles by make, model, type, or year (e.g. Mercedes, Van, Toyota)..."
             value={searchTerm}
             onChange={(e) => {
               setSearchTerm(e.target.value);
               setCurrentPage(1);
             }}
-            className="w-full pl-10 pr-4 py-2 border border-gray-300 text-white rounded-lg bg-theme-bg2 placeholder-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full pl-10 pr-4 py-2 border border-gray-300 text-white rounded-lg bg-theme-bg2 placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
             disabled={loading || isSubmitting || csvUploading}
           />
         </div>
@@ -1645,6 +1716,73 @@ const AddVehicleDimensions = () => {
       {error && (
         <div className="mb-4 p-3 bg-red-100 border border-red-400 text-red-700 rounded">
           Error: {error}
+        </div>
+      )}
+
+      {/* Approved Master Vehicle Catalog Search Results */}
+      {searchTerm.trim().length > 0 && (
+        <div className="mb-6 bg-theme-bg2 border border-blue-500/40 rounded-2xl p-4">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h3 className="text-base font-bold text-white">
+                Approved Vehicle Database Results ({filteredCatalogVehicles.length}
+                {filteredCatalogVehicles.length === 12 ? "+" : ""} found)
+              </h3>
+              <p className="text-xs text-gray-300">
+                Click any vehicle below to auto-fill its dimensions &amp; photos and add it to your fleet.
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => setSearchTerm("")}
+              className="text-xs px-3 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-gray-200 transition"
+            >
+              Clear Search
+            </button>
+          </div>
+
+          {filteredCatalogVehicles.length > 0 ? (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {filteredCatalogVehicles.map((cv) => (
+                <div
+                  key={cv._id}
+                  className="bg-theme-bg border border-white/10 hover:border-blue-400/60 rounded-xl p-3 flex items-center gap-3 transition"
+                >
+                  <img
+                    src={
+                      cv.images?.[0] ||
+                      "https://via.placeholder.com/80x60?text=Vehicle"
+                    }
+                    alt={`${cv.manufacturer} ${cv.model}`}
+                    className="w-20 h-16 object-cover rounded-lg border border-white/10 shrink-0 bg-slate-900"
+                    onError={(e) => {
+                      e.target.src =
+                        "https://via.placeholder.com/80x60?text=Vehicle";
+                    }}
+                  />
+                  <div className="flex-1 min-w-0">
+                    <div className="text-sm font-bold text-white truncate">
+                      {cv.manufacturer} {cv.model}
+                    </div>
+                    <div className="text-xs text-gray-300 truncate">
+                      {cv.vehicle} • {cv.yearOfManufacture}
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => handleSelectCatalogVehicle(cv)}
+                      className="mt-2 inline-flex items-center gap-1 px-3 py-1 rounded-lg bg-green-600 hover:bg-green-700 text-white text-xs font-semibold transition"
+                    >
+                      <FiPlus size={12} /> Select &amp; Add to Fleet
+                    </button>
+                  </div>
+                </div>
+              ))}
+            </div>
+          ) : (
+            <div className="text-sm text-gray-300 py-2">
+              No catalog vehicles matched &ldquo;{searchTerm}&rdquo;. Try another manufacturer (e.g. Mercedes, Toyota, Ford, Hyundai) or click <strong>Add Vehicle</strong>.
+            </div>
+          )}
         </div>
       )}
 

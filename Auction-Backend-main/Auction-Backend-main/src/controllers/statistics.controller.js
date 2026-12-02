@@ -25,27 +25,44 @@ export const getStatisticsByCountry = async (req, res) => {
       return res.status(400).json({ message: 'Invalid or unsupported country' });
     }
 
+    const languagesWithFallback = validLanguages.includes('en')
+      ? validLanguages
+      : [...validLanguages, 'en'];
+
     const stats = await Statistic.find({
       sources: {
         $elemMatch: {
-          language: { $in: validLanguages },
+          language: { $in: languagesWithFallback },
           url: { $exists: true, $type: 'array', $not: { $size: 0 } }
         }
       }
     });
 
-    const cleanedStats = stats.map((stat) => ({
-      ...stat.toObject(),
-      sources: (stat.sources || []).filter(
-        (source) =>
-          source &&
-          typeof source.language === 'string' &&
-          validLanguages.includes(source.language) &&
-          Array.isArray(source.url) &&
-          source.url.length > 0 &&
-          source.url.every((u) => typeof u === 'string' && u.trim() !== '')
-      ),
-    }));
+    const isValidSource = (source) =>
+      source &&
+      typeof source.language === 'string' &&
+      Array.isArray(source.url) &&
+      source.url.length > 0 &&
+      source.url.every((u) => typeof u === 'string' && u.trim() !== '');
+
+    const cleanedStats = stats
+      .map((stat) => {
+        const obj = stat.toObject();
+        const allValid = (obj.sources || []).filter(isValidSource);
+        const preferred = allValid.filter((s) => validLanguages.includes(s.language));
+        const selected = preferred.length > 0
+          ? preferred
+          : allValid.filter((s) => s.language === 'en');
+
+        return {
+          ...obj,
+          sources: selected.map((s) => ({
+            ...s,
+            url: s.url.map((u) => u.trim()),
+          })),
+        };
+      })
+      .filter((stat) => stat.sources.length > 0);
   
     res.json(cleanedStats);
   } catch (err) {

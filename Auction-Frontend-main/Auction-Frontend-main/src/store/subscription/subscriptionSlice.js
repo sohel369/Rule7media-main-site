@@ -218,7 +218,7 @@ const subscriptionSlice = createSlice({
       .addCase(checkSubscriptionStatus.rejected, (state, action) => {
         state.loading = false;
         state.error = action.payload;
-        state.subscriptionStatus = { status: "inactive" }; // Fallback to inactive
+        // Leave subscriptionStatus unchanged on transient failure so Protected falls back safely to persisted user status
       })
       .addCase(subscribeUser.pending, (state) => {
         state.loading = true;

@@ -64,22 +64,17 @@ const PricingMethodology = () => {
   const logInUser = JSON.parse(localStorage.getItem("user"));
 
   useEffect(() => {
-    if (country) {
-      dispatch(getStatisticsByCountry(country));
-    }
+    dispatch(getStatisticsByCountry(country || "Australia"));
     return () => {
       dispatch(reset());
     };
   }, [dispatch, country]);
 
   const onGetStartedClick = () => {
-if (!logInUser) {
-    window.open(
-      "https://digital-ocean-production-01ee.up.railway.app/login",
-      "_blank"
-    );
-    return;
-  }
+    if (!logInUser) {
+      navigate("/login");
+      return;
+    }
 
     const role = logInUser.userType?.toLowerCase();
 
@@ -590,12 +585,14 @@ if (!logInUser) {
               {videos && videos.length > 0 ? (
                 videos.map((video, index) => {
                   // URL extract
-                  const videoUrl =
+                  const rawVideoUrl =
                     typeof video === "string"
                       ? video
                       : Array.isArray(video?.url)
                         ? video.url[0]
                         : video?.url;
+                  const videoUrl =
+                    typeof rawVideoUrl === "string" ? rawVideoUrl.trim() : "";
 
                   // YouTube check
                   const isYouTube =

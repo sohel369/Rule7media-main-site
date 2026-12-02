@@ -11,7 +11,16 @@ import Vehicle from "../models/vehicle.model.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+const SEEDS_DIR = path.resolve(__dirname, "../seeds");
 const BACKUP_DIR = path.resolve(__dirname, "../../backups/backup-2026-07-29-12-57-07");
+
+const resolveSeedFile = (seedName, backupName) => {
+  const seedPath = path.join(SEEDS_DIR, seedName);
+  if (fs.existsSync(seedPath)) return seedPath;
+  const backupPath = path.join(BACKUP_DIR, backupName);
+  if (fs.existsSync(backupPath)) return backupPath;
+  return null;
+};
 
 const connectDB = async () => {
   try {
@@ -67,8 +76,8 @@ const connectDB = async () => {
     try {
       const statsCount = await Statistic.countDocuments();
       if (statsCount === 0) {
-        const statsFile = path.join(BACKUP_DIR, "statistics.json");
-        if (fs.existsSync(statsFile)) {
+        const statsFile = resolveSeedFile("statistics.seed.json", "statistics.json");
+        if (statsFile) {
           const rawStats = JSON.parse(fs.readFileSync(statsFile, "utf-8"));
           if (Array.isArray(rawStats) && rawStats.length > 0) {
             const sanitizedStats = rawStats.map((doc) => ({
@@ -106,8 +115,8 @@ const connectDB = async () => {
 
       const vehiclesCount = await Vehicle.countDocuments();
       if (vehiclesCount === 0) {
-        const vehiclesFile = path.join(BACKUP_DIR, "vehicles.json");
-        if (fs.existsSync(vehiclesFile)) {
+        const vehiclesFile = resolveSeedFile("vehicles.seed.json", "vehicles.json");
+        if (vehiclesFile) {
           const rawVehicles = JSON.parse(fs.readFileSync(vehiclesFile, "utf-8"));
           const adminUser = await User.findOne({ userType: "admin" }).select("_id").lean();
           const fallbackOwnerId = adminUser?._id || new mongoose.Types.ObjectId();

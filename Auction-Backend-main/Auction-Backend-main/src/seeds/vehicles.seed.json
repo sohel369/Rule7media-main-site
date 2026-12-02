@@ -1,0 +1,3017 @@
+[
+  {
+    "_id": "68bfdda89119475f680ef80a",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2021,
+    "manufacturer": "CITROEN",
+    "model": "Picasso",
+    "dimensions": {
+      "length": 174.8,
+      "width": 72,
+      "height": 63.4,
+      "wheelbase": 109.4,
+      "curbWeight": 3120,
+      "engineSize": 2,
+      "cabwidth": 72,
+      "cabheight": 63.4,
+      "bonnetwidth": 72,
+      "bonnetLength": 63.4
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755500101/xwshm37h7tuhovr95tys.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755500103/nhpoaeloinfsuue2iazj.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755500105/uhw2jxjmembtsf0y2ou1.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.497Z",
+    "updatedAt": "2025-09-09T07:56:24.497Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef827",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "CHRYSLER",
+    "model": "Country",
+    "dimensions": {
+      "length": 202.8,
+      "width": 78.7,
+      "height": 67.9,
+      "wheelbase": 121.2,
+      "curbWeight": 4334,
+      "engineSize": 3.3,
+      "cabwidth": 78.7,
+      "cabheight": 67.9,
+      "bonnetwidth": 78.7,
+      "bonnetLength": 67.9
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510323/p6ycycjmihyhrquyifei.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510326/imumvw9alqzzyoi3ajx0.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510327/sjzh5n5w3ve4utfqn4x2.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef82f",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2025,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Van",
+    "dimensions": {
+      "length": 233.5,
+      "width": 79.5,
+      "height": 96.3,
+      "wheelbase": 144,
+      "curbWeight": 3825,
+      "engineSize": 2,
+      "cabwidth": 79.5,
+      "cabheight": 96.3,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 96.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511035/k6q0gbnocs72ynwwe0f3.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511037/kgzb6ud7h43ekkxhikff.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511039/h9utnsb0y8rgw6az1xkd.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef85c",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2021,
+    "manufacturer": "OPEL",
+    "model": "S",
+    "dimensions": {
+      "length": 181.3,
+      "width": 79.1,
+      "height": 75,
+      "wheelbase": 115.2,
+      "curbWeight": 3973,
+      "engineSize": 2,
+      "cabwidth": 50,
+      "cabheight": 72,
+      "bonnetwidth": 55,
+      "bonnetLength": 45
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515155/ocpmypm2e4vopiizzajb.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515158/weoqe20gfvmyfr7exnre.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515160/eqzoqhfr2auknxtmfe5p.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.502Z",
+    "updatedAt": "2025-09-09T07:56:24.502Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef809",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "CITROEN",
+    "model": "Picasso",
+    "dimensions": {
+      "length": 174.3,
+      "width": 71.9,
+      "height": 64,
+      "wheelbase": 109.6,
+      "curbWeight": 2987,
+      "engineSize": 1.2,
+      "cabwidth": 71.9,
+      "cabheight": 64,
+      "bonnetwidth": 71.9,
+      "bonnetLength": 64
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755499827/pnzp23svasmpbzlxuvek.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755499828/ntnqjohd4wfyo9py9khx.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755499830/o86smha3yrda37xui3g4.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.497Z",
+    "updatedAt": "2025-09-09T07:56:24.497Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef815",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2021,
+    "manufacturer": "CITROEN",
+    "model": "Picasso",
+    "dimensions": {
+      "length": 181.1,
+      "width": 72,
+      "height": 64.6,
+      "wheelbase": 111.8,
+      "curbWeight": 2903,
+      "engineSize": 1.2,
+      "cabwidth": 72,
+      "cabheight": 64.6,
+      "bonnetwidth": 72,
+      "bonnetLength": 64.6
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755508834/cqqv4wp4wg3ewlntvxyd.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755508836/rpvfzg0k9lkrvtck3jjs.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755508838/yelr2ue7imkjszvagnsd.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.499Z",
+    "updatedAt": "2025-09-09T07:56:24.499Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef832",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2019,
+    "manufacturer": "FIAT",
+    "model": "Qubo",
+    "dimensions": {
+      "length": 155.8,
+      "width": 67.5,
+      "height": 68.3,
+      "wheelbase": 98.9,
+      "curbWeight": 2766.8,
+      "engineSize": 1.4,
+      "cabwidth": 67.5,
+      "cabheight": 68.3,
+      "bonnetwidth": 67.5,
+      "bonnetLength": 68.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515323/tidy1jkbtcgurdtb9yry.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515325/yoikvwwk4mb9lprnsa1n.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515327/o0uk4paezgpldlnxhdb7.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef846",
+    "country": "India",
+    "vehicle": "Van",
+    "yearOfManufacture": 2017,
+    "manufacturer": "HYUNDAI",
+    "model": "H-1",
+    "dimensions": {
+      "length": 201.8,
+      "width": 75.6,
+      "height": 75.8,
+      "wheelbase": 126,
+      "curbWeight": 4934,
+      "engineSize": 2.5,
+      "cabwidth": 52,
+      "cabheight": 74,
+      "bonnetwidth": 57,
+      "bonnetLength": 47
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513151/xfumalgqyxnykybgypky.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513153/k0iotmc3xggdaomye3ss.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513156/wdewu51vissrvqin4law.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef852",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2018,
+    "manufacturer": "OPEL",
+    "model": "Combo",
+    "dimensions": {
+      "length": 172.8,
+      "width": 72.1,
+      "height": 72.6,
+      "wheelbase": 108.5,
+      "curbWeight": 3340,
+      "engineSize": 1.4,
+      "cabwidth": 48,
+      "cabheight": 68,
+      "bonnetwidth": 53,
+      "bonnetLength": 43
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514343/dghvazobzvpvbftntqpc.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514345/jt2ayxypbipmlexmntr0.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514348/hwsvc1qvxohwhahik99e.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef80b",
+    "country": "USA",
+    "vehicle": "RWD",
+    "yearOfManufacture": 2024,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Crew",
+    "dimensions": {
+      "length": 233.5,
+      "width": 79.5,
+      "height": 100.1,
+      "wheelbase": 144,
+      "curbWeight": 5578,
+      "engineSize": 2,
+      "cabwidth": 79.5,
+      "cabheight": 100.1,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 100.1
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755500353/xk7df7rzm6rsf93qaiht.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755500355/sjhrrvk9wcfebuwezudv.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755500357/smpkgv2rynvungoarwhz.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.497Z",
+    "updatedAt": "2025-09-09T07:56:24.497Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef838",
+    "country": "Japan",
+    "vehicle": "Van",
+    "yearOfManufacture": 2017,
+    "manufacturer": "MAZDA",
+    "model": "Biante",
+    "dimensions": {
+      "length": 185.6,
+      "width": 69.7,
+      "height": 72.2,
+      "wheelbase": 112.2,
+      "curbWeight": 3677,
+      "engineSize": 2,
+      "cabwidth": 49,
+      "cabheight": 70,
+      "bonnetwidth": 54,
+      "bonnetLength": 44
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515684/jqnwk5yjqzejjsbx06se.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515686/hlecx8bmkrgj8yfzffew.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515689/yagwtgpewklmxyxa65no.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef83b",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2019,
+    "manufacturer": "GMC",
+    "model": "3500",
+    "dimensions": {
+      "length": 244.1,
+      "width": 79.2,
+      "height": 84.5,
+      "wheelbase": 135,
+      "curbWeight": 5206,
+      "engineSize": 6,
+      "cabwidth": 49,
+      "cabheight": 71,
+      "bonnetwidth": 55,
+      "bonnetLength": 43
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511926/x65tu9yvnlornljtnx3w.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511928/hmmkjz3a3ishnfxgyiuv.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511930/lzvlkb0rqn44uzt5mzbr.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef842",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2021,
+    "manufacturer": "BENZ",
+    "model": "V-Class",
+    "dimensions": {
+      "length": 192.7,
+      "width": 75.9,
+      "height": 74,
+      "wheelbase": 126,
+      "curbWeight": 4524,
+      "engineSize": 3,
+      "cabwidth": 50,
+      "cabheight": 72,
+      "bonnetwidth": 55,
+      "bonnetLength": 45
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512654/bja45fz7wafpgndf9vh8.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512657/r96adyqum2hnssor8nxq.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512659/mw6cmxoranld8pf6ww22.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef821",
+    "country": "USA",
+    "vehicle": "Wagon",
+    "yearOfManufacture": 2024,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Van",
+    "dimensions": {
+      "length": 233.5,
+      "width": 79.5,
+      "height": 100.1,
+      "wheelbase": 144,
+      "curbWeight": 3307,
+      "engineSize": 2,
+      "cabwidth": 79.5,
+      "cabheight": 100.1,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 100.1
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755503984/s4asz1fmxug6t9kixzmy.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755503985/kk864hdk3rgoeop4lh8j.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755503987/oqgfdyiwdfwtojk15rxk.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.499Z",
+    "updatedAt": "2025-09-09T07:56:24.499Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef826",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2024,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Van",
+    "dimensions": {
+      "length": 274,
+      "width": 79.7,
+      "height": 107.3,
+      "wheelbase": 170,
+      "curbWeight": 11030,
+      "engineSize": 3,
+      "cabwidth": 79.5,
+      "cabheight": 96.3,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 96.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510228/deylfy0b0es7cjim0pk4.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510230/pqnmx6rovgqt7sugfonv.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510232/nrm3udsdeje4khaympel.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef82e",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "DACIA",
+    "model": "Lodgy",
+    "dimensions": {
+      "length": 177.1,
+      "width": 68.9,
+      "height": 66.3,
+      "wheelbase": 110.6,
+      "curbWeight": 2793,
+      "engineSize": 1.2,
+      "cabwidth": 79.5,
+      "cabheight": 66.3,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 66.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755503052/cckalzhbxysc0qcmjkvn.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755503054/ge9iwguyows6zaxavqia.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755503055/xgyybqgunhien4nqaur8.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef839",
+    "country": "Japan",
+    "vehicle": "Van",
+    "yearOfManufacture": 2021,
+    "manufacturer": "NISSAN",
+    "model": "Serena",
+    "dimensions": {
+      "length": 184.6,
+      "width": 66.7,
+      "height": 73.4,
+      "wheelbase": 112.6,
+      "curbWeight": 3902,
+      "engineSize": 2,
+      "cabwidth": 50,
+      "cabheight": 72,
+      "bonnetwidth": 55,
+      "bonnetLength": 45
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511771/hcclwwfll7adhfbs32kb.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511773/bw1zpunrw5il0dndi7hb.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511776/mmeowxoyevblfakyf9nd.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef84c",
+    "country": "India",
+    "vehicle": "Van",
+    "yearOfManufacture": 2019,
+    "manufacturer": "KIA",
+    "model": "Rondo",
+    "dimensions": {
+      "length": 178.1,
+      "width": 71.1,
+      "height": 63.4,
+      "wheelbase": 108.3,
+      "curbWeight": 3049,
+      "engineSize": 1.6,
+      "cabwidth": 48,
+      "cabheight": 67,
+      "bonnetwidth": 53,
+      "bonnetLength": 43
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513578/lw9uu9r6jnm0lechotm7.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513580/ujt79zqxgx2z9vzezpei.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513582/zioj3xe4tfqnpsq6svn5.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef84d",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2023,
+    "manufacturer": "BENZ",
+    "model": "T-Class",
+    "dimensions": {
+      "length": 177.1,
+      "width": 73.2,
+      "height": 71.3,
+      "wheelbase": 106.9,
+      "curbWeight": 3265,
+      "engineSize": 1.6,
+      "cabwidth": 48,
+      "cabheight": 68,
+      "bonnetwidth": 53,
+      "bonnetLength": 43
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513968/wosmlbi8yuwq9vetsqpp.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513970/bzyanfhkjfzulps86cmk.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513972/xsqb1wctniguysveg8gg.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef814",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2025,
+    "manufacturer": "Toyota",
+    "model": "7-Passenger",
+    "dimensions": {
+      "length": 203.7,
+      "width": 78.5,
+      "height": 68.5,
+      "wheelbase": 120.5,
+      "curbWeight": 4725,
+      "engineSize": 2.5,
+      "cabwidth": 78.5,
+      "cabheight": 68.5,
+      "bonnetwidth": 78.5,
+      "bonnetLength": 68.5
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755508686/a6lgouqgkrxiwqrzwhzx.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755508688/txbdohvz8adgolr6kuzc.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755508690/fcds8rqkd8hik7vq6zwu.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.498Z",
+    "updatedAt": "2025-09-09T07:56:24.498Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef816",
+    "country": "USA",
+    "vehicle": "Body",
+    "yearOfManufacture": 2023,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Body",
+    "dimensions": {
+      "length": 273.5,
+      "width": 80,
+      "height": 94,
+      "wheelbase": 170,
+      "curbWeight": 4729,
+      "engineSize": 2,
+      "cabwidth": 80,
+      "cabheight": 94,
+      "bonnetwidth": 80,
+      "bonnetLength": 94
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755508964/iee9xtzecugd0cucuram.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755508966/ftf8fdfdfuk9nhbznlds.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755508968/gwss8l0bcjaivugd78vm.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.499Z",
+    "updatedAt": "2025-09-09T07:56:24.499Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef83a",
+    "country": "Japan",
+    "vehicle": "Van",
+    "yearOfManufacture": 2023,
+    "manufacturer": "NISSAN",
+    "model": "Sakura",
+    "dimensions": {
+      "length": 133.7,
+      "width": 58.1,
+      "height": 65.2,
+      "wheelbase": 98.2,
+      "curbWeight": 2381,
+      "engineSize": 20,
+      "cabwidth": 45,
+      "cabheight": 65,
+      "bonnetwidth": 50,
+      "bonnetLength": 40
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511846/msqchalba8a0mp1yntnz.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511848/qpx65gifkm0mf2atlffx.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511850/j63brmndbvabkzgb2n95.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef81e",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2025,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Van",
+    "dimensions": {
+      "length": 280,
+      "width": 79.5,
+      "height": 107.1,
+      "wheelbase": 144,
+      "curbWeight": 3516,
+      "engineSize": 100,
+      "cabwidth": 79.5,
+      "cabheight": 107.1,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 107.1
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509672/wglt6ggfcnnkw0a7solc.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509674/dxyppcy7sxwosamqotef.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509676/sgukn0qnolyfvskvlljc.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.499Z",
+    "updatedAt": "2025-09-09T07:56:24.499Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef833",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2017,
+    "manufacturer": "FIAT",
+    "model": "500L",
+    "dimensions": {
+      "length": 163,
+      "width": 70.1,
+      "height": 65.4,
+      "wheelbase": 0.1,
+      "curbWeight": 3064,
+      "engineSize": 0.9,
+      "cabwidth": 70.1,
+      "cabheight": 65.4,
+      "bonnetwidth": 70.1,
+      "bonnetLength": 65.4
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755501430/sgxmmio0lvvffzvwkcj0.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755501432/ytlv4nvo51ulq123xjek.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755501434/httihweai27ayfozpfjm.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef844",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2017,
+    "manufacturer": "OPEL",
+    "model": "OPC",
+    "dimensions": {
+      "length": 177.2,
+      "width": 70.9,
+      "height": 63.8,
+      "wheelbase": 106.3,
+      "curbWeight": 3450.2,
+      "engineSize": 2,
+      "cabwidth": 48,
+      "cabheight": 68,
+      "bonnetwidth": 53,
+      "bonnetLength": 43
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512820/kop0beafqflbla8eakqv.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512822/m3asa3j9yatbgtqvg3f5.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512824/btkrm0fytfscu2jn1p1c.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef850",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2018,
+    "manufacturer": "FORD",
+    "model": "C-Max",
+    "dimensions": {
+      "length": 172.4,
+      "width": 72,
+      "height": 63.4,
+      "wheelbase": 104.3,
+      "curbWeight": 3029,
+      "engineSize": 1.6,
+      "cabwidth": 72,
+      "cabheight": 63.4,
+      "bonnetwidth": 72,
+      "bonnetLength": 63.4
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514198/jrn1wnauhfroh8vdf88v.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514200/ke00u6o7k2vr4btfqlhx.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514202/tw7qvjyw7rczcvxxymlz.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef851",
+    "country": "Japan",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "NISSAN",
+    "model": "Serena",
+    "dimensions": {
+      "length": 187.8,
+      "width": 67.9,
+      "height": 72.8,
+      "wheelbase": 112.6,
+      "curbWeight": 3594,
+      "engineSize": 2,
+      "cabwidth": 50,
+      "cabheight": 72,
+      "bonnetwidth": 55,
+      "bonnetLength": 45
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514270/plr09brqqeekv6dwzm0v.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514273/zyrscdlpdhepibrvbwqc.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514275/jrpv9xzqty8tkm4dugx5.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef854",
+    "country": "India",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "KIA",
+    "model": "Carens",
+    "dimensions": {
+      "length": 178.1,
+      "width": 71.1,
+      "height": 63.4,
+      "wheelbase": 108.3,
+      "curbWeight": 3265,
+      "engineSize": 1.7,
+      "cabwidth": 48,
+      "cabheight": 67,
+      "bonnetwidth": 53,
+      "bonnetLength": 43
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514489/jzth5oedaauuooyoijgx.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514491/yywu7ccmohh2bnohezpp.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514493/yeguvb1gjjobrkagwrkt.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef856",
+    "country": "Japan",
+    "vehicle": "Van",
+    "yearOfManufacture": 2018,
+    "manufacturer": "NISSAN",
+    "model": "Quest",
+    "dimensions": {
+      "length": 200.8,
+      "width": 77.6,
+      "height": 71.5,
+      "wheelbase": 118.1,
+      "curbWeight": 4271,
+      "engineSize": 3.5,
+      "cabwidth": 51,
+      "cabheight": 73,
+      "bonnetwidth": 56,
+      "bonnetLength": 46
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514627/kn8psz0alugselfsusdh.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514629/kqwaqmdt8yddsktmfns5.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514631/tmppnuecqjcoamc2bfom.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef81b",
+    "country": "USA",
+    "vehicle": "Chassis",
+    "yearOfManufacture": 2025,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Chassis",
+    "dimensions": {
+      "length": 246,
+      "width": 80,
+      "height": 94.4,
+      "wheelbase": 144,
+      "curbWeight": 6433,
+      "engineSize": 2,
+      "cabwidth": 80,
+      "cabheight": 94.4,
+      "bonnetwidth": 80,
+      "bonnetLength": 94.4
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1754980098/cb6mn641pd6nyztq0rki.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1754980100/ouwqb5yqzywnhjofp8yh.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1754980102/qkty7xnk0upovnzzv21l.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.499Z",
+    "updatedAt": "2025-09-09T07:56:24.499Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef825",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2023,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Van",
+    "dimensions": {
+      "length": 202.4,
+      "width": 75.9,
+      "height": 75.2,
+      "wheelbase": 135,
+      "curbWeight": 4178,
+      "engineSize": 2,
+      "cabwidth": 75.9,
+      "cabheight": 75.2,
+      "bonnetwidth": 75.9,
+      "bonnetLength": 75.2
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510075/gnxkpbqvkc63la87jdp6.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510077/ldi6msudjqziqff3awzu.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510078/hbwyg1zjhpzjij7fa0zc.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.499Z",
+    "updatedAt": "2025-09-09T07:56:24.499Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef847",
+    "country": "Japan",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "MAZDA",
+    "model": "Flair",
+    "dimensions": {
+      "length": 133.7,
+      "width": 58.1,
+      "height": 64.6,
+      "wheelbase": 95.5,
+      "curbWeight": 1653,
+      "engineSize": 0.66,
+      "cabwidth": 45,
+      "cabheight": 65,
+      "bonnetwidth": 50,
+      "bonnetLength": 40
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513231/fykpsnkjvz2jt13hdyta.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513233/lhr2dgnwmbd1l3gqn2vb.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513236/uylozdkojyatrwmoja6m.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef84f",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "FORD",
+    "model": "Galaxy",
+    "dimensions": {
+      "length": 189.8,
+      "width": 73,
+      "height": 66,
+      "wheelbase": 112.2,
+      "curbWeight": 3823,
+      "engineSize": 1.6,
+      "cabwidth": 73,
+      "cabheight": 66,
+      "bonnetwidth": 73,
+      "bonnetLength": 66
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514130/uauxt8k6d94anvlac7rl.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514132/enqamypym0wbmrgdff3r.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514135/ylgqficu4sogwtkx3gvy.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef828",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2020,
+    "manufacturer": "CHRYSLER",
+    "model": "Pacifica",
+    "dimensions": {
+      "length": 203.8,
+      "width": 79.6,
+      "height": 69.9,
+      "wheelbase": 121.6,
+      "curbWeight": 4330,
+      "engineSize": 3.6,
+      "cabwidth": 79.6,
+      "cabheight": 69.9,
+      "bonnetwidth": 79.6,
+      "bonnetLength": 69.9
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755503229/o6vpacpj9qprwj3h198e.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755503231/o6cecbsbgvnh3lmtcfnc.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755503233/kn6shcglj22rbyaksiwf.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef82c",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "CHEVROLET",
+    "model": "Spin",
+    "dimensions": {
+      "length": 171.7,
+      "width": 68.3,
+      "height": 65.5,
+      "wheelbase": 103.1,
+      "curbWeight": 2650,
+      "engineSize": 1.8,
+      "cabwidth": 68.3,
+      "cabheight": 65.5,
+      "bonnetwidth": 68.3,
+      "bonnetLength": 65.5
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510677/rqpldlrdrvcmlojno3qj.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510679/yxo0od8yxjmhkuooyaci.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510681/mb5ob0ttysykcjufwdnl.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef82d",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "CITROEN",
+    "model": "Picasso",
+    "dimensions": {
+      "length": 174.3,
+      "width": 71.9,
+      "height": 64.5,
+      "wheelbase": 109.6,
+      "curbWeight": 3153,
+      "engineSize": 2,
+      "cabwidth": 71.9,
+      "cabheight": 64.5,
+      "bonnetwidth": 71.9,
+      "bonnetLength": 64.5
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510763/jetfe5ntzbqrot7l1ks8.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510765/dkznphcajq5hqmjfnt5a.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510767/kmsnt5t0fgyzw1opqtpb.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef835",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2019,
+    "manufacturer": "FIAT",
+    "model": "Living",
+    "dimensions": {
+      "length": 171.3,
+      "width": 68.1,
+      "height": 65.7,
+      "wheelbase": 102.8,
+      "curbWeight": 3252,
+      "engineSize": 1.6,
+      "cabwidth": 68.1,
+      "cabheight": 65.7,
+      "bonnetwidth": 68.1,
+      "bonnetLength": 65.7
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515461/gzvsdmnrrxxmcoammje1.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515464/ekpjkjs4hm4hyfyobjda.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515465/a8qoucwbqmy2l1vb69sj.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef83e",
+    "country": "Japan",
+    "vehicle": "Van",
+    "yearOfManufacture": 2017,
+    "manufacturer": "NISSAN",
+    "model": "Note",
+    "dimensions": {
+      "length": 161.4,
+      "width": 66.7,
+      "height": 60.2,
+      "wheelbase": 102.4,
+      "curbWeight": 2465,
+      "engineSize": 1.2,
+      "cabwidth": 47,
+      "cabheight": 67,
+      "bonnetwidth": 52,
+      "bonnetLength": 42
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512286/oze1rs5oag3hfda6joxg.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512288/ldugglchfcw3cdn61sk6.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512291/hlsyv3ldqfzyjlnkolh2.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef843",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2018,
+    "manufacturer": "FORD",
+    "model": "Connect",
+    "dimensions": {
+      "length": 173.9,
+      "width": 72.4,
+      "height": 73,
+      "wheelbase": 104.7,
+      "curbWeight": 3175,
+      "engineSize": 1,
+      "cabwidth": 72.4,
+      "cabheight": 73,
+      "bonnetwidth": 72.4,
+      "bonnetLength": 73
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512740/zzmmjkryeyiquo2ivhyu.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512742/khfgzhxrlw0zxgacdm7s.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512744/hkrprgoeq3co1xbc9vce.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef853",
+    "country": "India",
+    "vehicle": "Van",
+    "yearOfManufacture": 2020,
+    "manufacturer": "HINDUSTAN",
+    "model": "RTV/Ranger",
+    "dimensions": {
+      "length": 182.1,
+      "width": 66.9,
+      "height": 97.6,
+      "wheelbase": 100.4,
+      "curbWeight": 4608.4,
+      "engineSize": 2,
+      "cabwidth": 48,
+      "cabheight": 70,
+      "bonnetwidth": 50,
+      "bonnetLength": 40
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514415/qtqrehnnaxoigohdkxny.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514418/x8fynvavjahwtgyherjk.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514420/hbzymrjsit6frwjjnalb.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef81a",
+    "country": "USA",
+    "vehicle": "Flatbed",
+    "yearOfManufacture": 2025,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Flatbed",
+    "dimensions": {
+      "length": 233.5,
+      "width": 79.5,
+      "height": 96.3,
+      "wheelbase": 144,
+      "curbWeight": 4729,
+      "engineSize": 2,
+      "cabwidth": 79.5,
+      "cabheight": 96.3,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 96.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509389/p4cig9gsmidfdesyyhnq.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509391/mjjfn8pmc0gfa0jrqysn.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509394/zscvjo2eybvhz0tsa3y0.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.499Z",
+    "updatedAt": "2025-09-09T07:56:24.499Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef820",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "DACIA",
+    "model": "Dokker",
+    "dimensions": {
+      "length": 171.8,
+      "width": 43.1,
+      "height": 71.4,
+      "wheelbase": 110.6,
+      "curbWeight": 2822,
+      "engineSize": 1.6,
+      "cabwidth": 79.5,
+      "cabheight": 71.4,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 71.4
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755502919/k9igx8cxf98nmgt3neal.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755502921/yyyzndivoq1upfhu4ubs.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755502923/m0k6yloyt4pgh83hayyv.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.499Z",
+    "updatedAt": "2025-09-09T07:56:24.499Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef824",
+    "country": "USA",
+    "vehicle": "Body",
+    "yearOfManufacture": 2023,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Body",
+    "dimensions": {
+      "length": 273.5,
+      "width": 80,
+      "height": 94,
+      "wheelbase": 170,
+      "curbWeight": 4729,
+      "engineSize": 2,
+      "cabwidth": 80,
+      "cabheight": 94,
+      "bonnetwidth": 80,
+      "bonnetLength": 94
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509981/n5xl1jsghpqgkcijt3uq.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509984/ojvctbwzorbybcbgiujr.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509986/ywuj18qohljiip4wsjwo.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.499Z",
+    "updatedAt": "2025-09-09T07:56:24.499Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef834",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2017,
+    "manufacturer": "FIAT",
+    "model": "Doblo",
+    "dimensions": {
+      "length": 173.5,
+      "width": 72.1,
+      "height": 74.6,
+      "wheelbase": 108.5,
+      "curbWeight": 3153,
+      "engineSize": 1.4,
+      "cabwidth": 72.1,
+      "cabheight": 74.6,
+      "bonnetwidth": 72.1,
+      "bonnetLength": 74.6
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515394/z9eq0avba4jlwbfi3s4t.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515396/km76pi6prom3sxwqecne.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515398/mnvrbolhwq6gdkhf8dri.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef83d",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2018,
+    "manufacturer": "BENZ",
+    "model": "V-Class",
+    "dimensions": {
+      "length": 202.4,
+      "width": 88.5,
+      "height": 74,
+      "wheelbase": 126,
+      "curbWeight": 4729,
+      "engineSize": 2.5,
+      "cabwidth": 50,
+      "cabheight": 72,
+      "bonnetwidth": 55,
+      "bonnetLength": 45
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512191/sptbuq3daopcpioevbwn.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512194/uqwbzvnqha8fqsljqawh.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512196/zxayxj2zrodjasrqh6s6.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef841",
+    "country": "India",
+    "vehicle": "Van",
+    "yearOfManufacture": 2022,
+    "manufacturer": "KIA",
+    "model": "Carnival",
+    "dimensions": {
+      "length": 203,
+      "width": 78.5,
+      "height": 68.5,
+      "wheelbase": 121.7,
+      "curbWeight": 4376,
+      "engineSize": 3.5,
+      "cabwidth": 50,
+      "cabheight": 72,
+      "bonnetwidth": 55,
+      "bonnetLength": 45
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512570/wjsmzqlmk9r6oa2ohi6l.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512572/btqsjis7fzkp8flrh4qs.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512574/x64jib4gstqrczneafwm.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef80d",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "FIAT",
+    "model": "Idea",
+    "dimensions": {
+      "length": 155.7,
+      "width": 66.9,
+      "height": 67,
+      "wheelbase": 98.9,
+      "curbWeight": 2639,
+      "engineSize": 1.4,
+      "cabwidth": 66.9,
+      "cabheight": 67,
+      "bonnetwidth": 66.9,
+      "bonnetLength": 67
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755500839/s5qpt7ez33ajdcz8d11t.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755500841/g8qyk22ep3wrjkrfw6ny.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755500843/x7gcmus7e6lqgwqvymhh.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.497Z",
+    "updatedAt": "2025-09-09T07:56:24.497Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef845",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2025,
+    "manufacturer": "FIAT",
+    "model": "500L",
+    "dimensions": {
+      "length": 167,
+      "width": 70.2,
+      "height": 65.3,
+      "wheelbase": 102.8,
+      "curbWeight": 2910,
+      "engineSize": 1.4,
+      "cabwidth": 70.2,
+      "cabheight": 65.3,
+      "bonnetwidth": 70.2,
+      "bonnetLength": 65.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512905/jjs7p67tt6oduovw3qvi.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512907/v0hlp2mgvve2ihptgpxm.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512909/wmh60krextphxmsv5tey.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef849",
+    "country": "India",
+    "vehicle": "Van",
+    "yearOfManufacture": 2018,
+    "manufacturer": "KIA",
+    "model": "Carnival/Sedona",
+    "dimensions": {
+      "length": 201.4,
+      "width": 78.1,
+      "height": 68.5,
+      "wheelbase": 120.5,
+      "curbWeight": 4414,
+      "engineSize": 3.3,
+      "cabwidth": 50,
+      "cabheight": 72,
+      "bonnetwidth": 55,
+      "bonnetLength": 45
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513312/vageopai7nqbgsmvy7sd.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513315/lfupelicj52l2v767k9v.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513317/kzfb6ssnncnd07wq1cfb.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef84a",
+    "country": "Japan",
+    "vehicle": "Van",
+    "yearOfManufacture": 2023,
+    "manufacturer": "NISSAN",
+    "model": "Versa/Note",
+    "dimensions": {
+      "length": 163,
+      "width": 66.7,
+      "height": 60.5,
+      "wheelbase": 102.4,
+      "curbWeight": 2460,
+      "engineSize": 1.6,
+      "cabwidth": 47,
+      "cabheight": 67,
+      "bonnetwidth": 52,
+      "bonnetLength": 42
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513405/yghdfw9a2n91ocibrk7o.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513408/l6pw7yg4s4nnofezloc1.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513410/nosge7gir3vf30gvvze5.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef857",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2019,
+    "manufacturer": "FORD",
+    "model": "S-Max",
+    "dimensions": {
+      "length": 188.8,
+      "width": 75.4,
+      "height": 65.2,
+      "wheelbase": 112.2,
+      "curbWeight": 3627,
+      "engineSize": 1.5,
+      "cabwidth": 75.4,
+      "cabheight": 65.2,
+      "bonnetwidth": 75.4,
+      "bonnetLength": 65.2
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514750/lsgejdmxqb1he3stztt6.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514752/qwgklamvlxzzg7uowkp6.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514755/h6eumkcyyx8kacanth83.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef819",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2023,
+    "manufacturer": "CITROEN",
+    "model": "Berlingo",
+    "dimensions": {
+      "length": 173.2,
+      "width": 72.8,
+      "height": 71.3,
+      "wheelbase": 109.6,
+      "curbWeight": 3153,
+      "engineSize": 1.5,
+      "cabwidth": 72.8,
+      "cabheight": 71.3,
+      "bonnetwidth": 72.8,
+      "bonnetLength": 71.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509222/yqrgnb3ksttemqz2072g.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509224/rpqdpez2rsunblt0upbo.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509227/q4nvghh0vbbanob9lnan.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.499Z",
+    "updatedAt": "2025-09-09T07:56:24.499Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef81f",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2017,
+    "manufacturer": "CHEVROLET",
+    "model": "Express",
+    "dimensions": {
+      "length": 224,
+      "width": 79.4,
+      "height": 81.6,
+      "wheelbase": 135,
+      "curbWeight": 4845,
+      "engineSize": 4.3,
+      "cabwidth": 79.4,
+      "cabheight": 81.6,
+      "bonnetwidth": 79.4,
+      "bonnetLength": 81.6
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509765/kid5lonyrv2omekaejhv.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509767/tcqxmjsdma8v95kt6ymv.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509769/rdg9sbieri9sa6sj0b26.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.499Z",
+    "updatedAt": "2025-09-09T07:56:24.499Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef82b",
+    "country": "USA",
+    "vehicle": "Mobility",
+    "yearOfManufacture": 2024,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Mobility",
+    "dimensions": {
+      "length": 236,
+      "width": 80,
+      "height": 96,
+      "wheelbase": 170,
+      "curbWeight": 8500,
+      "engineSize": 2,
+      "cabwidth": 80,
+      "cabheight": 96,
+      "bonnetwidth": 80,
+      "bonnetLength": 96
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510586/k4fmj4c5qsswf1mo7kd6.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510588/zncc7j4lfisghryux2d4.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510590/mb7nvsrsnaamcflpfasf.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef830",
+    "country": "Indonesia",
+    "vehicle": "Van",
+    "yearOfManufacture": 2017,
+    "manufacturer": "Daewoo",
+    "model": "Damas",
+    "dimensions": {
+      "length": 125.98,
+      "width": 125.98,
+      "height": 75.59,
+      "wheelbase": 72.44,
+      "curbWeight": 1785,
+      "engineSize": 0.8,
+      "cabwidth": 125.98,
+      "cabheight": 125.98,
+      "bonnetwidth": 125.98,
+      "bonnetLength": 125.98
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511118/sfh2cydz1f8n8fswlh3p.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511120/t3hurhbyvajktd56kemq.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755511123/anhu3jfu0rv0nlkzl9o2.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef837",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2019,
+    "manufacturer": "GMC",
+    "model": "2500",
+    "dimensions": {
+      "length": 224.1,
+      "width": 79.2,
+      "height": 84.6,
+      "wheelbase": 135,
+      "curbWeight": 5291,
+      "engineSize": 4.8,
+      "cabwidth": 79.2,
+      "cabheight": 84.6,
+      "bonnetwidth": 79.2,
+      "bonnetLength": 84.6
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515624/pde2i240eayluzsmfr8s.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515625/repmqnnzfzay16y9ob9i.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515627/xpdjmawekeh8arlawyb3.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef83c",
+    "country": "India",
+    "vehicle": "Van",
+    "yearOfManufacture": 2018,
+    "manufacturer": "KIA",
+    "model": "Carens",
+    "dimensions": {
+      "length": 178.1,
+      "width": 71.1,
+      "height": 63.4,
+      "wheelbase": 108.3,
+      "curbWeight": 3104,
+      "engineSize": 1.6,
+      "cabwidth": 48,
+      "cabheight": 67,
+      "bonnetwidth": 53,
+      "bonnetLength": 43
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512024/m5h7cyunipjtqc399cf6.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512027/azcrooqffwbbkksopvtk.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512029/zkzckfdbdvcfjuoxgci0.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef84b",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2018,
+    "manufacturer": "OPEL",
+    "model": "C",
+    "dimensions": {
+      "length": 183.7,
+      "width": 74.2,
+      "height": 65.4,
+      "wheelbase": 108.7,
+      "curbWeight": 3618,
+      "engineSize": 1.6,
+      "cabwidth": 49,
+      "cabheight": 69,
+      "bonnetwidth": 54,
+      "bonnetLength": 44
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513479/amptjs0oma9hknqfokxm.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513481/ukhmgiwcvttnbe7xykkc.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513483/a5yw0buty9uvzwyaje3l.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef82a",
+    "country": "USA",
+    "vehicle": "Bed",
+    "yearOfManufacture": 2024,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Bed",
+    "dimensions": {
+      "length": 144,
+      "width": 90,
+      "height": 84,
+      "wheelbase": 170,
+      "curbWeight": 11000,
+      "engineSize": 2,
+      "cabwidth": 90,
+      "cabheight": 84,
+      "bonnetwidth": 90,
+      "bonnetLength": 84
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510417/g5ozljei254ha2ijh5bd.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510419/grunx2vpt1cv2ve9gmfd.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510421/ygzdjhebma0onfslwnme.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef840",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2021,
+    "manufacturer": "FORD",
+    "model": "Custom",
+    "dimensions": {
+      "length": 195.7,
+      "width": 79.9,
+      "height": 77.3,
+      "wheelbase": 115.5,
+      "curbWeight": 3968,
+      "engineSize": 2,
+      "cabwidth": 79.9,
+      "cabheight": 77.3,
+      "bonnetwidth": 79.9,
+      "bonnetLength": 77.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512455/tjikgbeechzmqmmbikyh.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512458/hdt84no2o6vabfcfecrl.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512460/ez9mzjbwj2fm1k3mr4uf.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef848",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2019,
+    "manufacturer": "FIAT",
+    "model": "Trekking",
+    "dimensions": {
+      "length": 168.1,
+      "width": 70.9,
+      "height": 66.1,
+      "wheelbase": 102.8,
+      "curbWeight": 2778,
+      "engineSize": 0.9,
+      "cabwidth": 70.9,
+      "cabheight": 66.1,
+      "bonnetwidth": 70.9,
+      "bonnetLength": 66.1
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513058/jyjdyfx6ds4do4i7gmfv.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513060/nqverotedbhc94hno7ot.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755513062/teeatjmu7s3ief5ykxvl.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef855",
+    "country": "Japan",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "NISSAN",
+    "model": "NV200",
+    "dimensions": {
+      "length": 173.2,
+      "width": 66.7,
+      "height": 73.2,
+      "wheelbase": 107.3,
+      "curbWeight": 2987,
+      "engineSize": 1.5,
+      "cabwidth": 48,
+      "cabheight": 67,
+      "bonnetwidth": 53,
+      "bonnetLength": 43
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514562/p0yqipmghmqtqoechwh7.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514564/hkwhfiipjnuqzmp5tyws.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514566/ajlowuyfhxfhbopcogx9.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef812",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2018,
+    "manufacturer": "CITROEN",
+    "model": "Berlingo",
+    "dimensions": {
+      "length": 172.4,
+      "width": 71.3,
+      "height": 70.9,
+      "wheelbase": 107.4,
+      "curbWeight": 2855,
+      "engineSize": 1.2,
+      "cabwidth": 71.3,
+      "cabheight": 70.9,
+      "bonnetwidth": 71.3,
+      "bonnetLength": 70.9
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755507939/za0u8pkptckvow3ktbhx.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755507942/jklgnxlcgxydij9jrvkv.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755507944/crmf1gun4e8mm3j8ru6t.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.498Z",
+    "updatedAt": "2025-09-09T07:56:24.498Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef822",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2025,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Van",
+    "dimensions": {
+      "length": 144,
+      "width": 79.5,
+      "height": 96.3,
+      "wheelbase": 144,
+      "curbWeight": 4699,
+      "engineSize": 2,
+      "cabwidth": 79.5,
+      "cabheight": 96.3,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 96.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755500639/iyaxbcgwd0jtdfzmxinh.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755500641/ur4rdb6peyakdnotpqbf.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755500643/ybw2m8tolrere7tgttzy.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.499Z",
+    "updatedAt": "2025-09-09T07:56:24.499Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef831",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2025,
+    "manufacturer": "CHRYSLER",
+    "model": "Pacifica",
+    "dimensions": {
+      "length": 203.8,
+      "width": 79.6,
+      "height": 69.9,
+      "wheelbase": 121.6,
+      "curbWeight": 4987,
+      "engineSize": 3.6,
+      "cabwidth": 79.6,
+      "cabheight": 69.9,
+      "bonnetwidth": 79.6,
+      "bonnetLength": 69.9
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515256/dverl6lpmuzcflynf7zx.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515258/b1e08yz5nebh2n1djpjx.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515260/ylhfkefz07rqun3fufx3.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef83f",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2017,
+    "manufacturer": "FORD",
+    "model": "B-Max",
+    "dimensions": {
+      "length": 159.8,
+      "width": 61,
+      "height": 63,
+      "wheelbase": 98,
+      "curbWeight": 2888,
+      "engineSize": 1.6,
+      "cabwidth": 61,
+      "cabheight": 63,
+      "bonnetwidth": 61,
+      "bonnetLength": 63
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512377/hhdavmt1qx5kisbxlxsd.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512380/xwxsa9elh47vykgd1uqq.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512382/qkshmgvxtyso7mvv91gr.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef84e",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "OPEL",
+    "model": "Tourer",
+    "dimensions": {
+      "length": 183.4,
+      "width": 74.2,
+      "height": 66.3,
+      "wheelbase": 108.7,
+      "curbWeight": 3589,
+      "engineSize": 1.4,
+      "cabwidth": 49,
+      "cabheight": 69,
+      "bonnetwidth": 54,
+      "bonnetLength": 44
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514051/noylrcag6avmpvblhz0i.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514054/ylpmlpa6v2bhovecsj4p.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514056/jb2ts90k3rh6ny2z8z2w.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.501Z",
+    "updatedAt": "2025-09-09T07:56:24.501Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef85a",
+    "country": "Japan",
+    "vehicle": "Van",
+    "yearOfManufacture": 2021,
+    "manufacturer": "MAZDA",
+    "model": "Premacy",
+    "dimensions": {
+      "length": 180.5,
+      "width": 78.3,
+      "height": 63.6,
+      "wheelbase": 108.3,
+      "curbWeight": 3285,
+      "engineSize": 1.6,
+      "cabwidth": 48,
+      "cabheight": 68,
+      "bonnetwidth": 53,
+      "bonnetLength": 43
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515002/p2ltpsqk861grsfgrvny.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515005/zu9rvhefho8pex9oabbh.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515007/rsccnofrohhpx2qtiz5b.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.502Z",
+    "updatedAt": "2025-09-09T07:56:24.502Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef823",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2025,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Van",
+    "dimensions": {
+      "length": 233.5,
+      "width": 79.5,
+      "height": 96.3,
+      "wheelbase": 144,
+      "curbWeight": 5192,
+      "engineSize": 2,
+      "cabwidth": 79.5,
+      "cabheight": 96.3,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 96.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509877/z7itrpib6h72pxs8x7lu.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509880/o6kufyx7dwurjv3flmdy.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509883/ojggtfmfyhszotmngf1q.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.499Z",
+    "updatedAt": "2025-09-09T07:56:24.499Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef829",
+    "country": "USA",
+    "vehicle": "Chassis",
+    "yearOfManufacture": 2025,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Chassis",
+    "dimensions": {
+      "length": 246,
+      "width": 80,
+      "height": 94.4,
+      "wheelbase": 170,
+      "curbWeight": 7506,
+      "engineSize": 2,
+      "cabwidth": 80,
+      "cabheight": 94.4,
+      "bonnetwidth": 80,
+      "bonnetLength": 94.4
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1754980380/cnqd5brhyfdqmqpmhbsz.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1754980382/m3dmlo9jdijefczy78nm.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1754980383/paxwvfw5uaaz0n7mij5y.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef836",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2021,
+    "manufacturer": "FORD",
+    "model": "Galaxy",
+    "dimensions": {
+      "length": 190.9,
+      "width": 84.1,
+      "height": 68.8,
+      "wheelbase": 112.2,
+      "curbWeight": 3765,
+      "engineSize": 1.5,
+      "cabwidth": 84.1,
+      "cabheight": 68.8,
+      "bonnetwidth": 84.1,
+      "bonnetLength": 68.8
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515559/eueudz1pugjea3qlkfqj.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515561/cuf7ycvy54roktwmknou.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515564/a2z9yfo7cwnbxtvvjt8a.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.500Z",
+    "updatedAt": "2025-09-09T07:56:24.500Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef859",
+    "country": "India",
+    "vehicle": "Van",
+    "yearOfManufacture": 2020,
+    "manufacturer": "KIA",
+    "model": "Carnival/Sedona",
+    "dimensions": {
+      "length": 201.4,
+      "width": 78.1,
+      "height": 68.5,
+      "wheelbase": 120.5,
+      "curbWeight": 4441,
+      "engineSize": 3.3,
+      "cabwidth": 50,
+      "cabheight": 72,
+      "bonnetwidth": 55,
+      "bonnetLength": 45
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514928/wnbfzlhm5zdxlbu5t99d.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514930/orztou5zihqrttnk0c5a.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514931/hg7qa1o3dpiuhad4rtpc.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.502Z",
+    "updatedAt": "2025-09-09T07:56:24.502Z"
+  },
+  {
+    "_id": "68bfdda89119475f680ef85b",
+    "country": "Kingdom",
+    "vehicle": "Van",
+    "yearOfManufacture": 2017,
+    "manufacturer": "BENZ",
+    "model": "B-Class",
+    "dimensions": {
+      "length": 173,
+      "width": 70.3,
+      "height": 61.3,
+      "wheelbase": 106.3,
+      "curbWeight": 3075,
+      "engineSize": 1.8,
+      "cabwidth": 47,
+      "cabheight": 67,
+      "bonnetwidth": 52,
+      "bonnetLength": 42
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515091/dbmrxcp5ajqhmzcd3bzo.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515093/ofanziqcnqgsum0lippn.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515095/ngnb8mmmytt29j5yltlj.png"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-09-09T07:56:24.502Z",
+    "updatedAt": "2025-09-09T07:56:24.502Z"
+  },
+  {
+    "_id": "68f9c385b764ea5f17f0cb64",
+    "country": "India",
+    "vehicle": "CX5",
+    "yearOfManufacture": 2025,
+    "manufacturer": "Mazda",
+    "model": "CX5",
+    "dimensions": {
+      "length": 23,
+      "width": 32,
+      "height": 32,
+      "wheelbase": 33,
+      "curbWeight": "1000",
+      "engineSize": "42.98",
+      "cabwidth": 21,
+      "cabheight": 34,
+      "bonnetwidth": 43,
+      "bonnetLength": 43
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1761198981/ca3filqwkabvgjhgnrfn.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "createdAt": "2025-10-23T05:56:21.568Z",
+    "updatedAt": "2026-01-12T07:55:49.401Z",
+    "__v": 0
+  },
+  {
+    "_id": "68f9da746f9acad7af7eae6f",
+    "country": "India",
+    "vehicle": "Van ",
+    "yearOfManufacture": 2024,
+    "manufacturer": "india",
+    "model": "CX5",
+    "dimensions": {
+      "length": 75,
+      "width": 767,
+      "height": 767,
+      "wheelbase": 76,
+      "curbWeight": "1150",
+      "engineSize": "67",
+      "cabwidth": 686,
+      "cabheight": 678,
+      "bonnetwidth": 866,
+      "bonnetLength": 868
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1761204851/dqqmvlblyx6zatjznma5.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1761204852/qffj4amlxy9axnuoewgx.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "68ede4562196336956ce8977",
+    "createdAt": "2025-10-23T07:34:12.876Z",
+    "updatedAt": "2026-01-12T07:55:59.582Z",
+    "__v": 0
+  },
+  {
+    "_id": "68fa0ec64455c561c387e500",
+    "country": "India",
+    "vehicle": "Large Delivery Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "Daewoo",
+    "model": "camery",
+    "dimensions": {
+      "length": 54,
+      "width": 546,
+      "height": 45,
+      "wheelbase": 55,
+      "curbWeight": "1100",
+      "engineSize": "545",
+      "cabwidth": 45,
+      "cabheight": 46,
+      "bonnetwidth": 45,
+      "bonnetLength": 46
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1761218243/eu1y8fh5y0reufo6p4rz.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1761218244/o31q9do67s7jdwjyfhru.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1761218246/xyhornvjpzkksaljmnf3.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "68f894329d02b1bc303c9fce",
+    "createdAt": "2025-10-23T11:17:26.244Z",
+    "updatedAt": "2026-01-12T07:56:16.956Z",
+    "__v": 0
+  },
+  {
+    "_id": "690998966fa68bd6a2aae9a1",
+    "country": "India",
+    "vehicle": "Customised truck",
+    "yearOfManufacture": 2024,
+    "manufacturer": "Test",
+    "model": "Truck12",
+    "dimensions": {
+      "length": 500,
+      "width": 601,
+      "height": 500,
+      "wheelbase": 50,
+      "curbWeight": "1000",
+      "engineSize": "50",
+      "cabwidth": 7,
+      "cabheight": 50,
+      "bonnetwidth": 50,
+      "bonnetLength": 50
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1762236717/p50333spxlyc7xulixpm.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1762236717/ev5euvgabnq77vigjeuj.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1762236717/w2qj5z7q92pwfsaebbuc.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1762236718/psmgv6k6jh6wt3igs01u.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1762236718/bsjt8hp80lpg4njhsyrq.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "69084e686fa68bd6a2aabf76",
+    "createdAt": "2025-11-04T06:09:26.867Z",
+    "updatedAt": "2026-01-12T07:56:28.513Z",
+    "__v": 0
+  },
+  {
+    "_id": "6926d654b452db2198fb8690",
+    "country": "India",
+    "vehicle": "VAN SUPER",
+    "yearOfManufacture": 2025,
+    "manufacturer": "india",
+    "model": "CX5",
+    "dimensions": {
+      "length": 255,
+      "width": 355,
+      "height": 322,
+      "wheelbase": 353,
+      "curbWeight": 5353,
+      "engineSize": 334,
+      "cabwidth": 433,
+      "cabheight": 443,
+      "bonnetwidth": 223,
+      "bonnetLength": 243
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764152912/xikoazyy1ixwrroealy9.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764152912/ketxsrfkmalijluzqhdo.webp",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764152914/ooiupb6aezbamkszrxj3.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "69269c55b452db2198fb78e9",
+    "createdAt": "2025-11-26T10:28:36.736Z",
+    "updatedAt": "2025-12-02T12:33:57.064Z",
+    "__v": 0
+  },
+  {
+    "_id": "693ff8d01c66cba678b2f89a",
+    "country": "United States",
+    "vehicle": "Van",
+    "yearOfManufacture": 2024,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Van",
+    "dimensions": {
+      "length": 234,
+      "width": 80,
+      "height": 97,
+      "wheelbase": 144,
+      "curbWeight": "1100",
+      "engineSize": "4",
+      "cabwidth": 81,
+      "cabheight": 99,
+      "bonnetwidth": 81,
+      "bonnetLength": 98
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764726022/d1z6sirf4s58t0fp5wfb.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-12-15T12:02:24.692Z",
+    "updatedAt": "2026-01-12T07:57:44.835Z"
+  },
+  {
+    "_id": "69400003e16e2c2f021789bd",
+    "country": "USA",
+    "vehicle": "Van",
+    "yearOfManufacture": 2024,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Van Model 1",
+    "dimensions": {
+      "length": 234,
+      "width": 79.7,
+      "height": 96.3,
+      "wheelbase": 144,
+      "curbWeight": 11030,
+      "engineSize": "0",
+      "cabwidth": 79.5,
+      "cabheight": 96.3,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 96.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764726022/d1z6sirf4s58t0fp5wfb.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764726022/d1z6sirf4s58t0fp5wfb.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764726022/d1z6sirf4s58t0fp5wfb.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-12-15T12:33:07.246Z",
+    "updatedAt": "2025-12-15T12:33:07.246Z"
+  },
+  {
+    "_id": "69400805f019eb88b597c32e",
+    "country": "USA",
+    "vehicle": "Large Delivery Van",
+    "yearOfManufacture": 2024,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Sprinter Van",
+    "dimensions": {
+      "length": 234,
+      "width": 79.7,
+      "height": 96.3,
+      "wheelbase": 144,
+      "curbWeight": "11,030",
+      "engineSize": "2.0L 4-Cylinder Diesel",
+      "cabwidth": 79.5,
+      "cabheight": 96.3,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 96.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764726022/d1z6sirf4s58t0fp5wfb.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764726022/d1z6sirf4s58t0fp5wfb.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764726022/d1z6sirf4s58t0fp5wfb.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "__v": 0,
+    "createdAt": "2025-12-15T13:07:17.134Z",
+    "updatedAt": "2025-12-15T13:07:17.134Z"
+  },
+  {
+    "_id": "69410666e40495e6c58f7652",
+    "country": "India",
+    "vehicle": "Small Delivery Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "Mercedes-Benz ",
+    "model": "camery",
+    "dimensions": {
+      "length": 4,
+      "width": 2,
+      "height": 5,
+      "wheelbase": 3,
+      "curbWeight": "1150",
+      "engineSize": "1002",
+      "cabwidth": 4,
+      "cabheight": 4,
+      "bonnetwidth": 5,
+      "bonnetLength": 4
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1765869157/vyl1pkdxsvgvmxr8dgsg.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1765869158/e6k39zeyahckqrwccup9.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "createdAt": "2025-12-16T07:12:38.155Z",
+    "updatedAt": "2025-12-16T07:13:13.685Z",
+    "__v": 0
+  },
+  {
+    "_id": "695c69dbcb8b2b3a53beddf8",
+    "country": "India",
+    "vehicle": "Outlander",
+    "yearOfManufacture": 2025,
+    "manufacturer": "Mitsubishi ",
+    "model": "Black Edition",
+    "dimensions": {
+      "length": 189,
+      "width": 150,
+      "height": 130,
+      "wheelbase": 97,
+      "curbWeight": "1750",
+      "engineSize": "20000",
+      "cabwidth": 85,
+      "cabheight": 150,
+      "bonnetwidth": 71,
+      "bonnetLength": 60
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1767664089/wue7lvp3kjrm5stksbrr.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1767664090/ikp7xb8samijaryjvxgy.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1767664091/daqz855vfzokweguljpa.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "695b45aae3a7b8401280d88d",
+    "createdAt": "2026-01-06T01:48:11.717Z",
+    "updatedAt": "2026-01-09T06:42:29.719Z",
+    "__v": 0,
+    "registrationPlate": "HR -16 R 1449"
+  },
+  {
+    "_id": "6960ba754563f6d782d8798e",
+    "country": "India",
+    "vehicle": "Large Delivery Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "Daewoo",
+    "model": "camery",
+    "registrationPlate": "HR 16 R 1434",
+    "dimensions": {
+      "length": 54,
+      "width": 545,
+      "height": 45,
+      "wheelbase": 54,
+      "curbWeight": "500",
+      "engineSize": "545",
+      "cabwidth": 45,
+      "cabheight": 45,
+      "bonnetwidth": 45,
+      "bonnetLength": 45
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1761218243/eu1y8fh5y0reufo6p4rz.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1761218244/o31q9do67s7jdwjyfhru.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1761218246/xyhornvjpzkksaljmnf3.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "695e58d4000a7b847cc50f46",
+    "createdAt": "2026-01-09T08:21:09.036Z",
+    "updatedAt": "2026-01-09T08:22:36.803Z",
+    "__v": 0
+  },
+  {
+    "_id": "6960d70e2546f9bfa24bef80",
+    "country": "India",
+    "vehicle": "Small Delivery Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "Mercedes-Benz ",
+    "model": "camery",
+    "registrationPlate": "HR 16 R 1449",
+    "dimensions": {
+      "length": 4,
+      "width": 2,
+      "height": 5,
+      "wheelbase": 3,
+      "curbWeight": "1150",
+      "engineSize": "1002",
+      "cabwidth": 4,
+      "cabheight": 4,
+      "bonnetwidth": 5,
+      "bonnetLength": 4
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1765869157/vyl1pkdxsvgvmxr8dgsg.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1765869158/e6k39zeyahckqrwccup9.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "695e58d4000a7b847cc50f46",
+    "createdAt": "2026-01-09T10:23:10.095Z",
+    "updatedAt": "2026-01-09T10:24:29.995Z",
+    "__v": 0
+  },
+  {
+    "_id": "69660e34332a005033146bbd",
+    "country": "India",
+    "vehicle": "Large Delivery Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "Daewoo",
+    "model": "camery",
+    "dailyMileage": 34,
+    "registrationPlate": "HR 68 R 1234",
+    "dimensions": {
+      "length": 54,
+      "width": 546,
+      "height": 45,
+      "wheelbase": 55,
+      "curbWeight": "1100",
+      "engineSize": "545",
+      "cabwidth": 45,
+      "cabheight": 46,
+      "bonnetwidth": 45,
+      "bonnetLength": 46
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1761218243/eu1y8fh5y0reufo6p4rz.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1761218244/o31q9do67s7jdwjyfhru.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1761218246/xyhornvjpzkksaljmnf3.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "68e8ed2e4f39219ff1c4ccb9",
+    "createdAt": "2026-01-13T09:19:48.252Z",
+    "updatedAt": "2026-01-13T09:20:15.240Z",
+    "__v": 0
+  },
+  {
+    "_id": "69688f450cae574f2a9076ab",
+    "country": "India",
+    "vehicle": "Large Delivery Van",
+    "yearOfManufacture": 2024,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Sprinter Van",
+    "dailyMileage": 77,
+    "registrationPlate": "HR 68 R 12347",
+    "dimensions": {
+      "length": 234,
+      "width": 79.7,
+      "height": 96.3,
+      "wheelbase": 144,
+      "curbWeight": "11",
+      "engineSize": "2.0L 4-Cylinder Diesel",
+      "cabwidth": 79.5,
+      "cabheight": 96.3,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 96.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764726022/d1z6sirf4s58t0fp5wfb.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764726022/d1z6sirf4s58t0fp5wfb.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764726022/d1z6sirf4s58t0fp5wfb.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "68e8ed2e4f39219ff1c4ccb9",
+    "createdAt": "2026-01-15T06:55:02.009Z",
+    "updatedAt": "2026-02-04T04:30:57.895Z",
+    "__v": 0
+  },
+  {
+    "_id": "696891a60cae574f2a9076f3",
+    "country": "Belgium",
+    "vehicle": "Wagon",
+    "yearOfManufacture": 2024,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Van",
+    "dailyMileage": 54,
+    "registrationPlate": "HR 16 R 1234",
+    "dimensions": {
+      "length": 233.5,
+      "width": 79.5,
+      "height": 100.1,
+      "wheelbase": 144,
+      "curbWeight": "3307",
+      "engineSize": "2",
+      "cabwidth": 79.5,
+      "cabheight": 100.1,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 100.1
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510586/k4fmj4c5qsswf1mo7kd6.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510588/zncc7j4lfisghryux2d4.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510590/mb7nvsrsnaamcflpfasf.png"
+    ],
+    "isApproved": true,
+    "addedBy": "68e8ed2e4f39219ff1c4ccb9",
+    "createdAt": "2026-01-15T07:05:10.131Z",
+    "updatedAt": "2026-02-04T04:31:04.667Z",
+    "__v": 0
+  },
+  {
+    "_id": "69689e57b2545673a00706d1",
+    "country": "India",
+    "vehicle": "Van",
+    "yearOfManufacture": 2018,
+    "manufacturer": "FORD",
+    "model": "C-Max",
+    "dailyMileage": 34,
+    "registrationPlate": "HR 16 R 1449",
+    "dimensions": {
+      "length": 172.4,
+      "width": 72,
+      "height": 63.4,
+      "wheelbase": 104.3,
+      "curbWeight": "3029",
+      "engineSize": "1.6",
+      "cabwidth": 72,
+      "cabheight": 63.4,
+      "bonnetwidth": 72,
+      "bonnetLength": 63.4
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514198/jrn1wnauhfroh8vdf88v.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514200/ke00u6o7k2vr4btfqlhx.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514202/tw7qvjyw7rczcvxxymlz.png"
+    ],
+    "isApproved": true,
+    "addedBy": "69689dd7b2545673a0070689",
+    "createdAt": "2026-01-15T07:59:19.414Z",
+    "updatedAt": "2026-01-15T08:00:24.128Z",
+    "__v": 0
+  },
+  {
+    "_id": "6971bb8e3a63f2ecb09e5bd6",
+    "country": "Australia",
+    "vehicle": "Outlander",
+    "yearOfManufacture": 2023,
+    "manufacturer": "Mitsubishi",
+    "model": "CX5",
+    "dailyMileage": 150,
+    "registrationPlate": "MH02AB1234",
+    "dimensions": {
+      "length": 480,
+      "width": 185,
+      "height": 168,
+      "wheelbase": 270,
+      "curbWeight": "1650",
+      "engineSize": "2.0L 4-Cylinder Diesel",
+      "cabwidth": 180,
+      "cabheight": 145,
+      "bonnetwidth": 160,
+      "bonnetLength": 110
+    },
+    "images": [
+      "https://mbdevstoreprd.blob.core.windows.net/cms-public-files/styles/news_full_hires/azblob/2024-12/mercedes-benz-van-images-news-stage%402x.png.webp?itok=qAqiE-Fy",
+      "https://developer.mercedes-benz.com/docs-and-specs/published/products/vehicle_images/documentation/with_Background.png",
+      "https://mbdevstoreprd.blob.core.windows.net/cms-public-files/styles/news_full_hires/azblob/2024-10/refueling%20and%20charging%20data%20and%20charging%20session%20data%20picture_0.jpg.webp?itok=kbrJZbFV"
+    ],
+    "isApproved": true,
+    "addedBy": "68e8ed2e4f39219ff1c4ccb9",
+    "createdAt": "2026-01-22T05:54:22.760Z",
+    "updatedAt": "2026-02-04T04:30:59.892Z",
+    "__v": 0
+  },
+  {
+    "_id": "698036bff3fe00f0756a2e53",
+    "country": "Australia",
+    "vehicle": "Outlander",
+    "yearOfManufacture": 2025,
+    "manufacturer": "Mitsubishi ",
+    "model": "Black Edition",
+    "dailyMileage": 500,
+    "registrationPlate": "ABC 123",
+    "dimensions": {
+      "length": 189,
+      "width": 150,
+      "height": 130,
+      "wheelbase": 97,
+      "curbWeight": "1750",
+      "engineSize": "20000",
+      "cabwidth": 85,
+      "cabheight": 150,
+      "bonnetwidth": 71,
+      "bonnetLength": 60
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1767664089/wue7lvp3kjrm5stksbrr.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1767664090/ikp7xb8samijaryjvxgy.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1767664091/daqz855vfzokweguljpa.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "69800e68f3fe00f0756a2abd",
+    "createdAt": "2026-02-02T05:31:43.507Z",
+    "updatedAt": "2026-02-04T04:31:02.726Z",
+    "__v": 0
+  },
+  {
+    "_id": "69803b1bace096ef393a6c4a",
+    "vehicle": "Outlander",
+    "yearOfManufacture": 2025,
+    "manufacturer": "Mitsubishi ",
+    "model": "Black Edition",
+    "dailyMileage": 12.51,
+    "registrationPlate": "HR 16 R 1234671",
+    "dimensions": {
+      "length": 189,
+      "width": 150,
+      "height": 130,
+      "wheelbase": 97,
+      "curbWeight": "1750",
+      "engineSize": "20000",
+      "cabwidth": 85,
+      "cabheight": 150,
+      "bonnetwidth": 71,
+      "bonnetLength": 60
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515394/z9eq0avba4jlwbfi3s4t.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515396/km76pi6prom3sxwqecne.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755515398/mnvrbolhwq6gdkhf8dri.png"
+    ],
+    "isApproved": true,
+    "addedBy": "68e8ed2e4f39219ff1c4ccb9",
+    "createdAt": "2026-02-02T05:50:19.702Z",
+    "updatedAt": "2026-02-12T04:36:20.138Z",
+    "__v": 0
+  },
+  {
+    "_id": "69814f7ba616840b48d4401f",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "CHRYSLER",
+    "model": "Country",
+    "dailyMileage": 300,
+    "registrationPlate": "ABC 124",
+    "dimensions": {
+      "length": 202.8,
+      "width": 78.7,
+      "height": 67.9,
+      "wheelbase": 121.2,
+      "curbWeight": "4334",
+      "engineSize": "3.3",
+      "cabwidth": 78.7,
+      "cabheight": 67.9,
+      "bonnetwidth": 78.7,
+      "bonnetLength": 67.9
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510323/p6ycycjmihyhrquyifei.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510326/imumvw9alqzzyoi3ajx0.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510327/sjzh5n5w3ve4utfqn4x2.png"
+    ],
+    "isApproved": true,
+    "addedBy": "69800e68f3fe00f0756a2abd",
+    "createdAt": "2026-02-03T01:29:31.205Z",
+    "updatedAt": "2026-02-04T04:31:06.545Z",
+    "__v": 0
+  },
+  {
+    "_id": "69815867a616840b48d44095",
+    "vehicle": "Van",
+    "yearOfManufacture": 2017,
+    "manufacturer": "NISSAN",
+    "model": "Note",
+    "dailyMileage": 600,
+    "registrationPlate": "ABC 125",
+    "dimensions": {
+      "length": 161.4,
+      "width": 66.7,
+      "height": 60.2,
+      "wheelbase": 102.4,
+      "curbWeight": "2465",
+      "engineSize": "1.2",
+      "cabwidth": 47,
+      "cabheight": 67,
+      "bonnetwidth": 52,
+      "bonnetLength": 42
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512286/oze1rs5oag3hfda6joxg.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512288/ldugglchfcw3cdn61sk6.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755512291/hlsyv3ldqfzyjlnkolh2.png"
+    ],
+    "isApproved": true,
+    "addedBy": "69800e68f3fe00f0756a2abd",
+    "createdAt": "2026-02-03T02:07:35.236Z",
+    "updatedAt": "2026-02-04T04:31:08.153Z",
+    "__v": 0
+  },
+  {
+    "_id": "6986be106b55051437c63308",
+    "vehicle": "Van",
+    "yearOfManufacture": 2017,
+    "manufacturer": "CHEVROLET",
+    "model": "Express",
+    "dailyMileage": 600,
+    "registrationPlate": "ABC 126",
+    "dimensions": {
+      "length": 224,
+      "width": 79.4,
+      "height": 81.6,
+      "wheelbase": 135,
+      "curbWeight": "4845",
+      "engineSize": "4.3",
+      "cabwidth": 79.4,
+      "cabheight": 81.6,
+      "bonnetwidth": 79.4,
+      "bonnetLength": 81.6
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509765/kid5lonyrv2omekaejhv.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509767/tcqxmjsdma8v95kt6ymv.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755509769/rdg9sbieri9sa6sj0b26.png"
+    ],
+    "isApproved": true,
+    "addedBy": "6986a3aa6b55051437c63063",
+    "createdAt": "2026-02-07T04:22:40.585Z",
+    "updatedAt": "2026-02-07T04:26:08.990Z",
+    "__v": 0
+  },
+  {
+    "_id": "6986c8686b55051437c634cd",
+    "vehicle": "Van",
+    "yearOfManufacture": 2018,
+    "manufacturer": "OPEL",
+    "model": "Combo",
+    "dailyMileage": 300,
+    "registrationPlate": "ABC 129",
+    "dimensions": {
+      "length": 172.8,
+      "width": 72.1,
+      "height": 72.6,
+      "wheelbase": 108.5,
+      "curbWeight": "3340",
+      "engineSize": "1.4",
+      "cabwidth": 48,
+      "cabheight": 68,
+      "bonnetwidth": 53,
+      "bonnetLength": 43
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514343/dghvazobzvpvbftntqpc.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514345/jt2ayxypbipmlexmntr0.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755514348/hwsvc1qvxohwhahik99e.png"
+    ],
+    "isApproved": true,
+    "addedBy": "6986a3aa6b55051437c63063",
+    "createdAt": "2026-02-07T05:06:48.568Z",
+    "updatedAt": "2026-05-12T09:21:10.867Z",
+    "__v": 0
+  },
+  {
+    "_id": "69f2d2d5a9628d26cc880d3b",
+    "vehicle": "Van",
+    "yearOfManufacture": 2016,
+    "manufacturer": "CHRYSLER",
+    "model": "Country",
+    "dailyMileage": 600,
+    "registrationPlate": "ABC 123",
+    "dimensions": {
+      "length": 202.8,
+      "width": 78.7,
+      "height": 67.9,
+      "wheelbase": 121.2,
+      "curbWeight": "4334",
+      "engineSize": "3.3",
+      "cabwidth": 78.7,
+      "cabheight": 67.9,
+      "bonnetwidth": 78.7,
+      "bonnetLength": 67.9
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510323/p6ycycjmihyhrquyifei.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510326/imumvw9alqzzyoi3ajx0.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1755510327/sjzh5n5w3ve4utfqn4x2.png"
+    ],
+    "isApproved": true,
+    "addedBy": "69f2c6eaa9628d26cc880b38",
+    "createdAt": "2026-04-30T03:56:05.079Z",
+    "updatedAt": "2026-05-01T03:47:24.825Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a604d180df1cf42a8dbc63b",
+    "vehicle": "Outlander",
+    "yearOfManufacture": 2025,
+    "manufacturer": "Mitsubishi ",
+    "model": "Black Edition",
+    "dailyMileage": 600,
+    "registrationPlate": "ABC 124",
+    "dimensions": {
+      "length": 189,
+      "width": 150,
+      "height": 130,
+      "wheelbase": 97,
+      "curbWeight": "1750",
+      "engineSize": "20000",
+      "cabwidth": 85,
+      "cabheight": 150,
+      "bonnetwidth": 71,
+      "bonnetLength": 60
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1767664089/wue7lvp3kjrm5stksbrr.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1767664090/ikp7xb8samijaryjvxgy.png",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1767664091/daqz855vfzokweguljpa.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "6a5c1c841a3d8e7a9a422ef9",
+    "createdAt": "2026-07-22T04:54:48.496Z",
+    "updatedAt": "2026-07-22T05:02:15.875Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a60510c0df1cf42a8dbc6df",
+    "vehicle": "Van",
+    "yearOfManufacture": 2024,
+    "manufacturer": "Mercedes-Benz",
+    "model": "Van Model 1",
+    "dailyMileage": 600,
+    "registrationPlate": "HR -16 R 1449",
+    "dimensions": {
+      "length": 234,
+      "width": 79.7,
+      "height": 96.3,
+      "wheelbase": 144,
+      "curbWeight": "11030",
+      "engineSize": "0",
+      "cabwidth": 79.5,
+      "cabheight": 96.3,
+      "bonnetwidth": 79.5,
+      "bonnetLength": 96.3
+    },
+    "images": [
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764726022/d1z6sirf4s58t0fp5wfb.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764726022/d1z6sirf4s58t0fp5wfb.jpg",
+      "http://res.cloudinary.com/dtycc8wio/image/upload/v1764726022/d1z6sirf4s58t0fp5wfb.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "6a5c1c841a3d8e7a9a422ef9",
+    "createdAt": "2026-07-22T05:11:40.727Z",
+    "updatedAt": "2026-07-22T05:12:46.416Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a66defbd0bbb970b3ba2985",
+    "vehicle": "Outlander",
+    "yearOfManufacture": 3,
+    "manufacturer": "Mitsubishi ",
+    "model": "Black Edition",
+    "dimensions": {
+      "length": 233,
+      "width": 164,
+      "height": 118,
+      "wheelbase": 163,
+      "curbWeight": "10000",
+      "engineSize": "4000",
+      "cabwidth": 160,
+      "cabheight": 180,
+      "bonnetwidth": 120,
+      "bonnetLength": 140
+    },
+    "images": [
+      "http://res.cloudinary.com/djqdnvecs/image/upload/v1785126651/wfv6wzb8cod0pcv9ajxg.jpg"
+    ],
+    "isApproved": true,
+    "addedBy": "67f4a9f5b6d86f56b68041f2",
+    "createdAt": "2026-07-27T04:30:51.588Z",
+    "updatedAt": "2026-07-27T04:30:51.588Z",
+    "__v": 0
+  }
+]

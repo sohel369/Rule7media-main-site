@@ -1,0 +1,380 @@
+[
+  {
+    "_id": "6a02c7f593ea4b11319209a0",
+    "sources": [
+      {
+        "url": [
+          "https://www.youtube.com/watch?v=b4JxRlb6Re4 "
+        ],
+        "description": "解鎖成功：全球平台對車輛貼膜業務的影響力",
+        "type": "external",
+        "language": "zh",
+        "_id": "6a02c7f593ea4b11319209a1"
+      }
+    ],
+    "videoType": "global",
+    "createdAt": "2026-05-12T06:25:57.018Z",
+    "updatedAt": "2026-05-12T06:25:57.018Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a02c87893ea4b11319209b8",
+    "sources": [
+      {
+        "url": [
+          "https://youtu.be/Cus5vL_S_gc"
+        ],
+        "description": "The Benefits Of Global Platforms to Vehicle Wrapping Businesses",
+        "type": "external",
+        "language": "en",
+        "_id": "6a22591ef629847dcd85d1cd"
+      }
+    ],
+    "videoType": "wrapper",
+    "createdAt": "2026-05-12T06:28:08.309Z",
+    "updatedAt": "2026-06-05T05:05:34.366Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a02c8ae93ea4b11319209c1",
+    "sources": [
+      {
+        "url": [
+          "https://youtu.be/cJqINt2knGY"
+        ],
+        "description": "30 Key Benefits of Global Platforms for Vehicle Wrapping Businesses More Leads,& Higher Revenue",
+        "type": "external",
+        "language": "en",
+        "_id": "6a03f0f304f26d1017a27a00"
+      }
+    ],
+    "videoType": "global",
+    "createdAt": "2026-05-12T06:29:02.351Z",
+    "updatedAt": "2026-05-13T03:33:07.416Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a02cbe193ea4b1131920ac6",
+    "sources": [
+      {
+        "url": [
+          "https://youtu.be/WWIeGByBfSw"
+        ],
+        "description": "Turn Your Trucks & Vans Into Profit Centers: Lease Ads on Your Fleet (UK, USA, AU, CA + Global)",
+        "type": "external",
+        "language": "en",
+        "_id": "6a03f1e604f26d1017a27a34"
+      }
+    ],
+    "videoType": "global",
+    "createdAt": "2026-05-12T06:42:41.202Z",
+    "updatedAt": "2026-05-13T03:37:10.093Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a02cbf693ea4b1131920ad3",
+    "sources": [
+      {
+        "url": [
+          "https://youtu.be/xKciE01a7G0"
+        ],
+        "description": "Why is my Internet Advertising Not Working ",
+        "type": "external",
+        "language": "en",
+        "_id": "6a1e3eeeb733fbe97ff9a26c"
+      }
+    ],
+    "videoType": "cpm",
+    "createdAt": "2026-05-12T06:43:02.119Z",
+    "updatedAt": "2026-06-02T02:24:46.420Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a02f67d93ea4b1131921033",
+    "sources": [
+      {
+        "url": [
+          "https://www.youtube.com/watch?v=AYW6hztsZYM&t=1s"
+        ],
+        "description": "Revolutionizing Advertising -The Power of Collaborative Campaigns 1",
+        "type": "external",
+        "language": "en",
+        "_id": "6a02f67d93ea4b1131921034"
+      }
+    ],
+    "videoType": "global",
+    "createdAt": "2026-05-12T09:44:29.643Z",
+    "updatedAt": "2026-05-12T09:44:29.643Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a06bf698d72ebe582104d02",
+    "sources": [
+      {
+        "url": [
+          "https://www.youtube.com/watch?v=AYW6hztsZYM&t=2s"
+        ],
+        "description": "Revolutionizing Advertising -The Power of Collaborative Campaigns 1  Rule7Media  Subscribe",
+        "type": "external",
+        "language": "en",
+        "_id": "6a06bf838d72ebe582104d1e"
+      }
+    ],
+    "videoType": "buyerMarket",
+    "createdAt": "2026-05-15T06:38:33.505Z",
+    "updatedAt": "2026-05-15T06:38:59.365Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a06c6e98d72ebe582104e9b",
+    "sources": [
+      {
+        "url": [
+          "https://www.youtube.com/watch?v=AYW6hztsZYM&t=2s"
+        ],
+        "description": "How It Works",
+        "type": "external",
+        "language": "en",
+        "_id": "6a06c6e98d72ebe582104e9c"
+      }
+    ],
+    "videoType": "howItWork",
+    "createdAt": "2026-05-15T07:10:33.282Z",
+    "updatedAt": "2026-05-15T07:10:33.282Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a06d1b08d72ebe5821051ee",
+    "sources": [
+      {
+        "url": [
+          "https://www.youtube.com/watch?v=WWIeGByBfSw"
+        ],
+        "description": "Turn Your Trucks & Vans Into Profit Centers: Lease Ads on Your Fleet (UK, USA, AU, CA + Global)",
+        "type": "external",
+        "language": "en",
+        "_id": "6a34ae1409b465cab9a850c1"
+      }
+    ],
+    "videoType": "pricingMethodology",
+    "createdAt": "2026-05-15T07:56:32.489Z",
+    "updatedAt": "2026-06-19T02:48:52.386Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a1cf36a80e1fe7807c39ff0",
+    "sources": [
+      {
+        "url": [
+          "https://youtu.be/-uv0FwPD7d4"
+        ],
+        "description": "Révolutionner la publicité : le pouvoir des campagnes collaboratives",
+        "type": "external",
+        "language": "fr",
+        "_id": "6a1cf36a80e1fe7807c39ff1"
+      }
+    ],
+    "videoType": "global",
+    "createdAt": "2026-06-01T02:50:18.872Z",
+    "updatedAt": "2026-06-01T02:50:18.872Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a1cfacb80e1fe7807c3a0af",
+    "sources": [
+      {
+        "url": [
+          "https://youtu.be/64TMm7zOYWk"
+        ],
+        "description": "革新广告：协作营销的力量",
+        "type": "external",
+        "language": "zh",
+        "_id": "6a1cfacb80e1fe7807c3a0b0"
+      }
+    ],
+    "videoType": "global",
+    "createdAt": "2026-06-01T03:21:47.684Z",
+    "updatedAt": "2026-06-01T03:21:47.684Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a1d1e956b53f03cd57a9250",
+    "sources": [
+      {
+        "url": [
+          "https://www.youtube.com/watch?v=Ykvs7-FZz10&t=1s"
+        ],
+        "description": "A Personal Message from the Founder",
+        "type": "external",
+        "language": "en",
+        "_id": "6a1d1e956b53f03cd57a9251"
+      }
+    ],
+    "videoType": "franchiseFaq",
+    "createdAt": "2026-06-01T05:54:29.052Z",
+    "updatedAt": "2026-06-01T05:54:29.052Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a223e9df629847dcd85ce34",
+    "sources": [
+      {
+        "url": [
+          "https://www.youtube.com/watch?v=WWIeGByBfSw"
+        ],
+        "description": "Turn Your Trucks & Vans Into Profit Centers: Lease Ads on Your Fleet (UK, USA, AU, CA + Global)",
+        "type": "external",
+        "language": "en",
+        "_id": "6a223e9df629847dcd85ce35"
+      }
+    ],
+    "videoType": "fleetOwner",
+    "createdAt": "2026-06-05T03:12:29.626Z",
+    "updatedAt": "2026-06-05T03:12:29.626Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a225b3cf629847dcd85d251",
+    "sources": [
+      {
+        "url": [
+          "https://youtu.be/cJqINt2knGY"
+        ],
+        "description": "30 Key Benefits of Global Platforms for Vehicle Wrapping Businesses More Leads,& Higher Revenue",
+        "type": "external",
+        "language": "en",
+        "_id": "6a225b9bf629847dcd85d26c"
+      }
+    ],
+    "videoType": "wrapper",
+    "createdAt": "2026-06-05T05:14:36.264Z",
+    "updatedAt": "2026-06-05T05:16:11.757Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a225f3df629847dcd85d30e",
+    "sources": [
+      {
+        "url": [
+          "https://youtu.be/0iXnJizr_Ts"
+        ],
+        "description": "A Paradigm Shift in Advertising-Stop Wasting Money on Social Ads-The $1.25 CPM Revolution",
+        "type": "external",
+        "language": "en",
+        "_id": "6a225f3df629847dcd85d30f"
+      }
+    ],
+    "videoType": "buyerMarket",
+    "createdAt": "2026-06-05T05:31:41.531Z",
+    "updatedAt": "2026-06-05T05:31:41.531Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a2260cbf629847dcd85d37d",
+    "sources": [
+      {
+        "url": [
+          "https://youtu.be/0iXnJizr_Ts"
+        ],
+        "description": "A Paradigm Shift in Advertising-Stop Wasting Money on Social Ads-The $1.25 CPM Revolution",
+        "type": "external",
+        "language": "en",
+        "_id": "6a2260cbf629847dcd85d37e"
+      }
+    ],
+    "videoType": "global",
+    "createdAt": "2026-06-05T05:38:19.588Z",
+    "updatedAt": "2026-06-05T05:38:19.588Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a34ae6109b465cab9a850db",
+    "sources": [
+      {
+        "url": [
+          "https://www.youtube.com/watch?v=WWIeGByBfSw"
+        ],
+        "description": "https://www.youtube.com/watch?v=WWIeGByBfSw",
+        "type": "external",
+        "language": "en",
+        "_id": "6a34ae7f09b465cab9a850f2"
+      }
+    ],
+    "videoType": "global",
+    "createdAt": "2026-06-19T02:50:09.795Z",
+    "updatedAt": "2026-06-19T02:50:39.164Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a34aeaf09b465cab9a8510a",
+    "sources": [
+      {
+        "url": [
+          "https://youtu.be/xKciE01a7G0"
+        ],
+        "description": "The Real Reason Your adds don't convert.-Stop Burning Budget on Digital Noise !!!",
+        "type": "external",
+        "language": "en",
+        "_id": "6a34af0209b465cab9a85125"
+      }
+    ],
+    "videoType": "global",
+    "createdAt": "2026-06-19T02:51:27.546Z",
+    "updatedAt": "2026-06-19T02:52:50.351Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a34d2e509b465cab9a85478",
+    "sources": [
+      {
+        "url": [
+          "https://www.youtube.com/watch?v=Ykvs7-FZz10&t=1s"
+        ],
+        "description": "A personal message from the Founders",
+        "type": "external",
+        "language": "en",
+        "_id": "6a34d2e509b465cab9a85479"
+      }
+    ],
+    "videoType": "global",
+    "createdAt": "2026-06-19T05:25:58.001Z",
+    "updatedAt": "2026-06-19T05:25:58.001Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a34d44f09b465cab9a854d3",
+    "sources": [
+      {
+        "url": [
+          "https://youtu.be/Cus5vL_S_gc"
+        ],
+        "description": "Grow Your Vehicle Wrapping Business with Global Platforms  More Clients, Bigger Jobs, Higher Revenue",
+        "type": "external",
+        "language": "en",
+        "_id": "6a34d44f09b465cab9a854d4"
+      }
+    ],
+    "videoType": "global",
+    "createdAt": "2026-06-19T05:31:59.441Z",
+    "updatedAt": "2026-06-19T05:31:59.441Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a34d4e309b465cab9a854f4",
+    "sources": [
+      {
+        "url": [
+          "https://youtu.be/AYW6hztsZYM"
+        ],
+        "description": "Collaboration over Competition produces substantial budget savings",
+        "type": "external",
+        "language": "en",
+        "_id": "6a34d51409b465cab9a85512"
+      }
+    ],
+    "videoType": "pricingMethodology",
+    "createdAt": "2026-06-19T05:34:27.046Z",
+    "updatedAt": "2026-06-19T05:35:16.007Z",
+    "__v": 0
+  }
+]

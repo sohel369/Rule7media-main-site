@@ -427,10 +427,10 @@ export const getSubscriptionPlanes = async (req, res) => {
 // });
 export const verifySession = asyncHandler(async (req, res) => {
   const { sessionId } = req.params;
-  const userId = req.user?._id?.toString();
+  const authUserId = req.user?._id?.toString();
 
-  if (!sessionId || !userId) {
-    return res.status(400).json({ success: false, message: "Session ID and User ID required" });
+  if (!sessionId) {
+    return res.status(400).json({ success: false, message: "Session ID required" });
   }
 
   try {
@@ -438,11 +438,20 @@ export const verifySession = asyncHandler(async (req, res) => {
       expand: ['subscription', 'subscription.latest_invoice', 'customer'],
     });
 
-    if (session.payment_status !== 'paid' || session.status !== 'complete') {
+    const isCompletedPayment =
+      session.status === 'complete' &&
+      ['paid', 'no_payment_required'].includes(session.payment_status);
+
+    if (!isCompletedPayment) {
       return res.status(400).json({ success: false, message: "Payment not completed" });
     }
 
-    if (session.metadata.userId !== userId) {
+    const userId = authUserId || session.metadata?.userId;
+    if (!userId) {
+      return res.status(400).json({ success: false, message: "User ID required" });
+    }
+
+    if (authUserId && session.metadata?.userId && session.metadata.userId !== authUserId) {
       return res.status(403).json({ success: false, message: "Unauthorized" });
     }
 

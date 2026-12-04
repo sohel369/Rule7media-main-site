@@ -256,14 +256,26 @@ const AdvancedSearchPage = () => {
     }
   }, []);
 
+  const isAdminUser = authUser?.userType?.toLowerCase() === "admin";
+  const allowedCountry =
+    authUser?.country || authUser?.location?.country || userCountry || "";
+
   // Pre-populate form and update states when country changes or user/savedSearch is ready
   useEffect(() => {
-    const activeCountry = country || savedSearch?.country || authUser?.country || authUser?.location?.country || userCountry || "Australia";
+    if (!isAdminUser && allowedCountry) {
+      if (country !== allowedCountry) {
+        setCountry(allowedCountry);
+      }
+      updateStatesForCountry(allowedCountry);
+      return;
+    }
+    const activeCountry =
+      country || savedSearch?.country || allowedCountry || "Australia";
     if (activeCountry) {
       setCountry(activeCountry);
       updateStatesForCountry(activeCountry);
     }
-  }, [country, savedSearch, authUser, userCountry, updateStatesForCountry]);
+  }, [isAdminUser, allowedCountry, country, savedSearch, updateStatesForCountry]);
 
   // Keep form fields synced with user profile or saved previous search
   useEffect(() => {
@@ -324,6 +336,19 @@ const AdvancedSearchPage = () => {
 
   const handleCountryChange = (e) => {
     const selected = e.target.value;
+    if (
+      !isAdminUser &&
+      allowedCountry &&
+      selected &&
+      selected.toLowerCase() !== allowedCountry.toLowerCase()
+    ) {
+      toast.error(
+        `Searches are currently available within your country (${allowedCountry}).`
+      );
+      setCountry(allowedCountry);
+      updateStatesForCountry(allowedCountry);
+      return;
+    }
     setCountry(selected);
     setState("");
     updateStatesForCountry(selected);
@@ -391,6 +416,19 @@ const AdvancedSearchPage = () => {
   // ✅ Submit handler with persistence in localStorage and auto-adding current typed zip
   const handleSearchSubmit = async (e) => {
     e.preventDefault();
+
+    if (
+      !isAdminUser &&
+      allowedCountry &&
+      country &&
+      country.toLowerCase() !== allowedCountry.toLowerCase()
+    ) {
+      toast.error(
+        `Searches are currently available within your country (${allowedCountry}).`
+      );
+      setCountry(allowedCountry);
+      return;
+    }
 
     // Auto-include any entered postcode(s) (including comma-separated like "4211,4315,4216") that weren't clicked "Add"
     const activeZipCodes = [...zipCodes];
@@ -604,8 +642,14 @@ const AdvancedSearchPage = () => {
                 <label className={labelClass}>Country</label>
                 <select 
                   value={country} 
-                  onChange={handleCountryChange} 
-                  className={fieldClass + " cursor-pointer"}
+                  onChange={handleCountryChange}
+                  disabled={!isAdminUser && Boolean(allowedCountry)}
+                  className={
+                    fieldClass +
+                    (!isAdminUser && allowedCountry
+                      ? " opacity-75 cursor-not-allowed"
+                      : " cursor-pointer")
+                  }
                 >
                   <option value="">Select Country</option>
                   {countries.map((c) => (
@@ -614,6 +658,11 @@ const AdvancedSearchPage = () => {
                     </option>
                   ))}
                 </select>
+                {!isAdminUser && allowedCountry && (
+                  <p className="text-[11px] text-slate-400 mt-1">
+                    Territory search is currently scoped to {allowedCountry}.
+                  </p>
+                )}
               </div>
 
               <div>

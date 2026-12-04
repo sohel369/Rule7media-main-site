@@ -1,7 +1,9 @@
 import Vehicle from "../models/vehicle.model.js";
+import User from "../models/user.model.js";
 import fs from "fs";
 import Papa from "papaparse";
 import { uploadOnCloudinary } from "../utils/cloudinary.js";
+import { getEmailTransporter, getFromAddress } from "../utils/emailTransporter.js";
 
 export const addVehicle = async (req, res) => {
   try {
@@ -619,6 +621,51 @@ const cleanRegistrationPlate = registrationPlate.trim().toUpperCase();
     });
 
     res.status(201).json({ success: true, data: newVehicle });
+
+    // Fire-and-forget Admin email notification for pending vehicle approval
+    setImmediate(async () => {
+      try {
+        const transporter = await getEmailTransporter();
+        const fromAddress = await getFromAddress();
+        const [owner, admins] = await Promise.all([
+          User.findById(fleetOwnerId).select("firstName lastname email company").lean(),
+          User.find({ userType: "admin" }).select("email").lean(),
+        ]);
+        const recipients = [
+          ...new Set(
+            [
+              fromAddress,
+              process.env.ADMIN_NOTIFICATION_EMAIL,
+              ...(admins || []).map((a) => a.email),
+            ].filter((e) => e && typeof e === "string" && e.includes("@") && !e.toLowerCase().endsWith("@admin.com"))
+          ),
+        ];
+        const targetTo = recipients.length > 0 ? recipients.join(",") : fromAddress;
+        if (!targetTo) return;
+
+        await transporter.sendMail({
+          from: fromAddress,
+          to: targetTo,
+          subject: `New Vehicle Pending Approval — ${manufacturer} ${model} (${newVehicle.registrationPlate})`,
+          html: `
+            <div style="font-family: Arial, sans-serif; padding: 20px; color: #1e293b;">
+              <h2 style="color: #e11d48;">New Fleet Vehicle Submitted for Approval</h2>
+              <p>A fleet owner has added a new vehicle that requires Admin approval before it can be listed in an auction:</p>
+              <ul>
+                <li><strong>Manufacturer / Model:</strong> ${manufacturer} ${model} (${yearOfManufacture})</li>
+                <li><strong>Vehicle Type:</strong> ${vehicle}</li>
+                <li><strong>Registration Plate:</strong> ${newVehicle.registrationPlate}</li>
+                <li><strong>Daily Mileage:</strong> ${newVehicle.dailyMileage} km/day</li>
+                <li><strong>Submitted By:</strong> ${owner?.firstName || ""} ${owner?.lastname || ""} (${owner?.email || fleetOwnerId})</li>
+              </ul>
+              <p>Please log in to the Admin Panel → Add Vehicle to review and approve this submission.</p>
+            </div>
+          `,
+        });
+      } catch (mailErr) {
+        console.warn("⚠️ Admin vehicle approval email notice:", mailErr.message);
+      }
+    });
   } catch (error) {
     console.error("Error creating vehicle:", error);
     res.status(500).json({

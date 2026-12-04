@@ -2459,21 +2459,23 @@ const AddVehicleDimensions = () => {
                     <label className="text-sm font-medium text-white">
                       Daily Kilometers (km/day)*
                     </label>
-                    <input
-                      name="dailyMileage"
-                      value={formData.dailyMileage || ""}
-                      onChange={handleChange}
-                      placeholder="Daily Kilometers (km/day) *"
-                      type="text"
-                      min="1"
-                      step="1"
-                      className="border border-gray-300 p-3 pr-12 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 w-full bg-theme-bg2 text-white"
-                      required
-                      disabled={isSubmitting}
-                    />
-                    <span className="absolute right-3 top-1/2 transform -translate-y-1/2 text-white">
-                      km/day
-                    </span>
+                    <div className="relative">
+                      <input
+                        name="dailyMileage"
+                        value={formData.dailyMileage || ""}
+                        onChange={handleChange}
+                        placeholder="e.g. 250"
+                        type="text"
+                        min="1"
+                        step="1"
+                        className="border border-gray-300 p-3 pr-16 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 w-full bg-theme-bg2 text-white"
+                        required
+                        disabled={isSubmitting}
+                      />
+                      <span className="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-300 text-xs pointer-events-none">
+                        km/day
+                      </span>
+                    </div>
                   </div>
 
                   <div className="flex flex-col gap-1">

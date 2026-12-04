@@ -31,16 +31,31 @@ const buildLocationFilter = ({ country, state, postCodes }) => {
   }
 
   if (Array.isArray(postCodes) && postCodes.length > 0) {
-    const codes = postCodes.filter((c) => c && c.toString().trim()).map((c) => c.toString().trim());
+    // Support comma, semicolon, or whitespace separated postcodes (e.g. "4211,4315,4216")
+    const codes = [
+      ...new Set(
+        postCodes
+          .flatMap((c) => (c ? c.toString().split(/[\s,;]+/) : []))
+          .map((c) => c.trim())
+          .filter(Boolean)
+      ),
+    ];
     if (codes.length > 0) {
+      const codeRegexes = codes.map(
+        (code) => new RegExp(`(^|\\b)${code.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(\\b|$)`, "i")
+      );
       andClauses.push({
         $or: [
-          { "location.zip": { $in: codes } },
-          { "zip": { $in: codes } },
-          { "postCode": { $in: codes } },
-          { "postCodes": { $in: codes } },
-          { "zipCodesCovered": { $in: codes } },
-          { "location.zipCodes": { $in: codes } },
+          { "location.zip": { $in: codeRegexes } },
+          { "location.name": { $in: codeRegexes } },
+          { "additionalLocations.zip": { $in: codeRegexes } },
+          { "additionalLocations.name": { $in: codeRegexes } },
+          { "location.geoLocations.name": { $in: codeRegexes } },
+          { "zip": { $in: codeRegexes } },
+          { "postCode": { $in: codeRegexes } },
+          { "postCodes": { $in: codeRegexes } },
+          { "zipCodesCovered": { $in: codeRegexes } },
+          { "location.zipCodes": { $in: codeRegexes } },
         ],
       });
     }

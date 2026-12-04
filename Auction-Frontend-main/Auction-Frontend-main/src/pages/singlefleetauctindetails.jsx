@@ -38,6 +38,7 @@ import { fetchVehicles } from "../store/vehicle/vehicleSlice";
 import { fetchSoldWraps } from "../store/order/OrderSlice";
 import { parseISO, isAfter } from "date-fns";
 import { HeaderLeaderboard, MediumRectangle } from "../components/AdSlots";
+import { getCurrentUser } from "../store/auth/authSlice";
 
 const FleetAuctionDetails = () => {
   const { id } = useParams();
@@ -199,9 +200,22 @@ const FleetAuctionDetails = () => {
     }
   }, [dispatch, id]);
 
-  useEffect((fleetOwnerId) => {
-    dispatch(getVehicalAvalibality(fleetOwnerId));
-  }, []);
+  useEffect(() => {
+    const ownerId =
+      auctionData?.fleetOwner?._id ||
+      auctionData?.fleetOwner ||
+      auctionData?.user?._id ||
+      auctionData?.user;
+    if (ownerId) {
+      dispatch(getVehicalAvalibality(ownerId));
+    }
+  }, [dispatch, auctionData?.fleetOwner, auctionData?.user]);
+
+  useEffect(() => {
+    if (logInUser?._id || user?._id) {
+      dispatch(getCurrentUser());
+    }
+  }, [dispatch]);
 
   useEffect(() => {
     if (auctionData?.currentBids) {
@@ -594,18 +608,25 @@ const FleetAuctionDetails = () => {
           <FiInfo className="w-6 h-6" />
         </button>
         {showInfo && (
-          <div className="absolute top-8 right-0 w-80 p-4 bg-white border border-gray-200 rounded-md shadow-lg z-50 text-sm text-gray-700">
-            <p className="mb-2 font-semibold">
-              {capitalizeWords("What is Request Budget?")}
+          <div className="absolute top-8 right-0 w-80 p-4 bg-white border border-gray-200 rounded-md shadow-lg z-50 text-sm text-gray-700 space-y-2 leading-relaxed">
+            <p className="font-semibold text-gray-900">
+              What is Request Budget?
             </p>
             <p>
-              {capitalizeWords(
-                "As an Advertiser, you can request a budget to propose your expected rates for advertising spaces (Rear Doors, One Side, Both Sides, Full Wrap) on fleet vehicles. Enter your budget per square meter in the provided fields. After submission, your request will be sent to Fleet Managers, who can review your proposal and match it with their available advertising spaces. You'll be notified when a Fleet Manager responds or accepts your budget request."
-              )}
+              As an advertiser, you can request a budget to propose your expected rates for advertising spaces (rear doors, one side, both sides, full wrap) on fleet vehicles.
+            </p>
+            <p>
+              Enter your budget per square meter in the provided fields.
+            </p>
+            <p>
+              After submission, your request will be sent to fleet managers, who can review your proposal and match it with their available advertising spaces.
+            </p>
+            <p>
+              You&apos;ll be notified when a fleet manager responds or accepts your budget request.
             </p>
             <button
               onClick={() => setShowInfo(false)}
-              className="mt-3 text-blue-600 hover:underline"
+              className="mt-2 text-blue-600 hover:underline font-medium"
             >
               Close
             </button>
@@ -1048,13 +1069,18 @@ const FleetAuctionDetails = () => {
                           </button>
                         ) : !user?.paymentVerified ? (
                           <Link
-                            to={{
-                              pathname: "/user-profile/payment-method",
-                              search: `?redirect=${encodeURIComponent(window.location.pathname)}`,
-                              state: {
-                                from: window.location.pathname,
-                                auctionId: params.id,
-                              },
+                            to={`/user-profile/payment-method?redirect=${encodeURIComponent(window.location.pathname)}`}
+                            state={{
+                              from: window.location.pathname,
+                              auctionId: params.id,
+                            }}
+                            onClick={() => {
+                              try {
+                                sessionStorage.setItem(
+                                  "returnAfterPayment",
+                                  window.location.pathname
+                                );
+                              } catch {}
                             }}
                             className="w-full block text-center py-1 md:py-2 bg-orange-600 text-white rounded hover:bg-orange-700 text-xs md:text-sm"
                           >

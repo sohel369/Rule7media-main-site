@@ -1682,22 +1682,39 @@ if (startDate >= endDate) {
                     className="w-full px-3 py-2 bg-theme-bg border border-gray-400 rounded-md text-gray-400 cursor-not-allowed"
                     disabled
                   >
-                    <option>-- No approved vehicles available --</option>
+                    <option>
+                      {fleetvehclelist?.length > 0
+                        ? `-- ${fleetvehclelist.length} vehicle(s) pending Admin approval --`
+                        : "-- No approved vehicles available --"}
+                    </option>
                   </select>
                   <p className="text-sm text-yellow-400 text-center">
-                    No approved vehicles yet.{" "}
-                    <span className="block text-xs mt-1 text-gray-300">
-                      Only vehicles approved by the admin will appear here.
-                    </span>{" "}
-                    <button
-                      onClick={() =>
-                        navigate("/user-profile/add-vehicle-dimensions")
-                      }
-                      className="underline hover:text-yellow-300 font-medium"
-                    >
-                      Add a vehicle
-                    </button>{" "}
-                    to create an auction.
+                    {fleetvehclelist?.length > 0 ? (
+                      <>
+                        You have <strong>{fleetvehclelist.length}</strong>{" "}
+                        vehicle(s) currently <strong>Pending Admin Approval</strong>.{" "}
+                        <span className="block text-xs mt-1 text-gray-300">
+                          Once approved by Admin, your vehicle will automatically appear here so you can launch an auction.
+                        </span>
+                      </>
+                    ) : (
+                      <>
+                        No approved vehicles yet.{" "}
+                        <span className="block text-xs mt-1 text-gray-300">
+                          Only vehicles approved by the admin will appear here.
+                        </span>{" "}
+                        <button
+                          type="button"
+                          onClick={() =>
+                            navigate("/user-profile/add-vehicle-dimensions")
+                          }
+                          className="underline hover:text-yellow-300 font-medium"
+                        >
+                          Add a vehicle
+                        </button>{" "}
+                        to create an auction.
+                      </>
+                    )}
                   </p>
                 </div>
               ) : (

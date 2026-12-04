@@ -898,6 +898,15 @@ const CheckoutForm = () => {
           cardElement.clear();
         }
 
+        // Immediately mark user paymentVerified in localStorage before refreshing Redux user
+        try {
+          const cachedUser = JSON.parse(localStorage.getItem("user") || "null");
+          if (cachedUser) {
+            cachedUser.paymentVerified = true;
+            localStorage.setItem("user", JSON.stringify(cachedUser));
+          }
+        } catch {}
+
         await dispatch(getCurrentUser());
         await fetchPaymentMethod();
         await fetchAllPaymentMethods();
@@ -907,22 +916,28 @@ const CheckoutForm = () => {
         setEditingCard(null);
         resetFormFields();
 
+        const searchParams = new URLSearchParams(location.search);
+        const redirectParam = searchParams.get("redirect");
+        const storedReturnPath = sessionStorage.getItem("returnAfterPayment");
+        if (storedReturnPath) {
+          sessionStorage.removeItem("returnAfterPayment");
+        }
+
         if (redirectToAuction && redirectPath) {
-          navigate(redirectPath);
-        } else {
-          let redirectTo = "/user-profile/payment-method";
-          const searchParams = new URLSearchParams(location.search);
-          const redirectParam = searchParams.get("redirect");
-          if (redirectParam) {
-            redirectTo = redirectParam;
-          } else if (location.state?.auctionId) {
-            const auctionId = location.state.auctionId;
-            const fromPage = location.state.from || "";
-            redirectTo = fromPage.includes("single-fleet-auction-detail")
-              ? `/single-fleet-auction-detail/${auctionId}`
-              : `/single-auction-detail/${auctionId}`;
-          }
+          navigate(redirectPath, { replace: true });
+        } else if (redirectParam) {
+          navigate(redirectParam, { replace: true });
+        } else if (storedReturnPath) {
+          navigate(storedReturnPath, { replace: true });
+        } else if (location.state?.auctionId) {
+          const auctionId = location.state.auctionId;
+          const fromPage = location.state.from || "";
+          const redirectTo = fromPage.includes("single-fleet-auction-detail")
+            ? `/single-fleet-auction-detail/${auctionId}`
+            : `/single-auction-detail/${auctionId}`;
           navigate(redirectTo, { replace: true });
+        } else {
+          navigate("/user-profile/payment-method", { replace: true });
         }
       } else {
         toast.error(
@@ -1276,6 +1291,22 @@ const CheckoutForm = () => {
               <FaCreditCard className="text-theme-color" /> Payment Methods
             </h1>
             <div className="flex gap-3">
+              {(() => {
+                const sp = new URLSearchParams(location.search);
+                const backUrl = sp.get("redirect") || sessionStorage.getItem("returnAfterPayment");
+                if (!backUrl) return null;
+                return (
+                  <button
+                    onClick={() => {
+                      sessionStorage.removeItem("returnAfterPayment");
+                      navigate(backUrl);
+                    }}
+                    className="flex items-center gap-2 px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 font-semibold transition-all"
+                  >
+                    ← Return to Auction &amp; Bid
+                  </button>
+                );
+              })()}
               <button
                 onClick={() => {
                   setShowCardManager(true);
@@ -1647,13 +1678,17 @@ const CheckoutForm = () => {
   );
 };
 
+const STRIPE_PUBLIC_KEY =
+  import.meta.env.VITE_STRIPE_PUBLIC_KEY ||
+  "pk_test_51RI0UFFM11eA9IXhRNiYDYNjKlfeJSNKp3uUmMpp3ujQiKW8zvoCAWkIgR4LW2bidkil06NsitcsLmtJYS1oY8kU00O3QRpodm";
+
 const PaymentMethod = () => {
   const [stripePromise, setStripePromise] = useState(null);
 
   useEffect(() => {
     const initializeStripe = async () => {
       try {
-        const stripe = await loadStripe(import.meta.env.VITE_STRIPE_PUBLIC_KEY);
+        const stripe = await loadStripe(STRIPE_PUBLIC_KEY);
         setStripePromise(stripe);
       } catch (error) {
         console.error("Failed to load Stripe:", error);

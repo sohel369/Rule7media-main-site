@@ -93,6 +93,11 @@ const connectDB = async () => {
             console.log(`✅ Auto-seeded ${sanitizedStats.length} explainer videos into Statistics collection!`);
           }
         }
+      } else {
+        // Clean up duplicate video entry that had a raw URL as its description
+        await Statistic.deleteMany({
+          "sources.description": "https://www.youtube.com/watch?v=WWIeGByBfSw",
+        });
       }
     } catch (statsSeedErr) {
       console.warn("⚠️ Statistics auto-seed notice:", statsSeedErr.message);

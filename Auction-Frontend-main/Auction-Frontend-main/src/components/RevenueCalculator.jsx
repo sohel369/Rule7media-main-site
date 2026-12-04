@@ -88,38 +88,33 @@ discount24Month: 0,
     }
 
     const dim = vehicle.dimensions;
+    // Database stores vehicle dimensions in inches (consistent with Cart.jsx & singlefleetauctindetails.jsx)
+    const INCH_TO_METER = 0.0254;
+    const lengthM = (Number(dim.length) || 0) * INCH_TO_METER;
+    const widthM = (Number(dim.width) || 0) * INCH_TO_METER;
+    const heightM = (Number(dim.height) || 0) * INCH_TO_METER;
 
     const calculateOneSideArea = () => {
-      // One side area: length × height (in cm) / 10000 = m²
-      const sideArea = ((dim.length || 0) * (dim.height || 0)) / 10000;
-      const rounded = Math.round(sideArea * 100) / 100;
-
-      return rounded;
+      // One side area: length × height (in meters) = m²
+      const sideArea = lengthM * heightM;
+      return Math.round(sideArea * 100) / 100;
     };
 
     const calculateTwoSidesArea = () => {
-      const oneSide = calculateOneSideArea();
-      const twoSides = Math.round(oneSide * 2 * 100) / 100;
-
-      return twoSides;
+      const twoSides = lengthM * heightM * 2;
+      return Math.round(twoSides * 100) / 100;
     };
 
     const calculateRearDoorsArea = () => {
-      // Rear doors: width × height (in cm) / 10000 = m²
-      const rearArea = ((dim.width || 0) * (dim.height || 0)) / 10000;
-      const rounded = Math.round(rearArea * 100) / 100;
-
-      return rounded;
+      // Rear doors: width × height (in meters) = m²
+      const rearArea = widthM * heightM;
+      return Math.round(rearArea * 100) / 100;
     };
 
     const calculateFullWrapArea = () => {
-      const oneSideArea = calculateOneSideArea();
-      const twoSidesArea = oneSideArea * 2; // Use direct calculation
-      const rearDoorsArea = calculateRearDoorsArea();
-      const fullWrap =
-        Math.round((oneSideArea + twoSidesArea + rearDoorsArea) * 100) / 100;
-
-      return fullWrap;
+      // Full wrap: Both Sides + Rear Doors (consistent with commercial vehicle wrap surface area)
+      const fullWrap = lengthM * heightM * 2 + widthM * heightM;
+      return Math.round(fullWrap * 100) / 100;
     };
 
     const areas = {
@@ -423,9 +418,9 @@ const discount =
                   <div className="mt-2 p-2 bg-gray-800 rounded text-xs">
                     <p className="text-gray-400">
                       Vehicle Dimensions: L=
-                      {selectedVehicleFromDB.dimensions.length}cm × W=
-                      {selectedVehicleFromDB.dimensions.width}cm × H=
-                      {selectedVehicleFromDB.dimensions.height}cm
+                      {((Number(selectedVehicleFromDB.dimensions.length) || 0) * 0.0254).toFixed(2)}m × W=
+                      {((Number(selectedVehicleFromDB.dimensions.width) || 0) * 0.0254).toFixed(2)}m × H=
+                      {((Number(selectedVehicleFromDB.dimensions.height) || 0) * 0.0254).toFixed(2)}m
                     </p>
                   </div>
                 )}

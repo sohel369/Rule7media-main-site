@@ -288,24 +288,6 @@
     "__v": 0
   },
   {
-    "_id": "6a34ae6109b465cab9a850db",
-    "sources": [
-      {
-        "url": [
-          "https://www.youtube.com/watch?v=WWIeGByBfSw"
-        ],
-        "description": "https://www.youtube.com/watch?v=WWIeGByBfSw",
-        "type": "external",
-        "language": "en",
-        "_id": "6a34ae7f09b465cab9a850f2"
-      }
-    ],
-    "videoType": "global",
-    "createdAt": "2026-06-19T02:50:09.795Z",
-    "updatedAt": "2026-06-19T02:50:39.164Z",
-    "__v": 0
-  },
-  {
     "_id": "6a34aeaf09b465cab9a8510a",
     "sources": [
       {

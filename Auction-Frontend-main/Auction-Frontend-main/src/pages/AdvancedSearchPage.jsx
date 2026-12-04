@@ -165,13 +165,64 @@ const AdvancedSearchPage = () => {
     ).filter(Boolean);
   }, [vehicles]);
 
-  // Vehicle options with "All" option at top
+  const DEFAULT_VEHICLE_TYPES = [
+    "Box Van",
+    "Cargo Van",
+    "Large Delivery Van",
+    "Medium Delivery Van",
+    "Small Delivery Van",
+    "Passenger Van",
+    "Refrigerated Van",
+    "Short Haul Interstate Truck",
+    "Long Haul Interstate Truck",
+    "B-Double Truck",
+    "Transit Bus",
+    "Large SUV",
+    "Medium SUV",
+    "Small SUV",
+    "Large Pick Up/Ute",
+    "Medium Pick Up/Ute",
+    "Small Pick Up/Ute",
+    "Large Saloon",
+    "Medium Saloon",
+    "Small Saloon",
+    "Refuse Truck",
+    "Liquid/Fuel Truck",
+    "Cement Mixer",
+    "Curtain Trailers",
+    "Removalist Vans",
+    "Dump Truck",
+  ];
+
+  // Vehicle options with "All" option at top (always includes all standard commercial vehicle types)
   const vehicleOptionsList = useMemo(() => {
-    const options = searchType === "campaign"
-      ? categoryList.map((c) => ({ value: c._id, label: c.name }))
-      : dynamicVehicleTypes.map((t) => ({ value: t, label: t }));
-    
-    return [{ value: "ALL", label: "All Vehicle Types" }, ...options];
+    if (searchType === "campaign") {
+      const catNames = categoryList.map((c) => c.name?.trim()).filter(Boolean);
+      const mergedNames = [
+        ...new Set([...catNames, ...DEFAULT_VEHICLE_TYPES]),
+      ];
+      return [
+        { value: "ALL", label: "All Vehicle Types" },
+        ...mergedNames.map((name) => {
+          const matchedCat = categoryList.find(
+            (c) => c.name?.trim().toLowerCase() === name.toLowerCase()
+          );
+          return { value: matchedCat ? matchedCat._id : name, label: name };
+        }),
+      ];
+    }
+
+    const mergedAuctionTypes = [
+      ...new Set([
+        ...DEFAULT_VEHICLE_TYPES,
+        ...categoryList.map((c) => c.name?.trim()).filter(Boolean),
+        ...dynamicVehicleTypes,
+      ]),
+    ];
+    return [
+      { value: "ALL", label: "All Vehicle Types" },
+      ...mergedAuctionTypes.map((t) => ({ value: t, label: t })),
+    ];
   }, [searchType, categoryList, dynamicVehicleTypes]);
 
   // Helpers
@@ -279,9 +330,18 @@ const AdvancedSearchPage = () => {
   };
 
   const addZipCode = () => {
-    const value = postCode.trim().toUpperCase();
-    if (value && !zipCodes.includes(value)) {
-      setZipCodes((prev) => [...prev, value]);
+    const entries = postCode
+      .split(/[\s,;]+/)
+      .map((z) => z.trim().toUpperCase())
+      .filter(Boolean);
+    if (entries.length > 0) {
+      setZipCodes((prev) => {
+        const merged = [...prev];
+        entries.forEach((z) => {
+          if (!merged.includes(z)) merged.push(z);
+        });
+        return merged;
+      });
       setPostCode("");
     }
   };
@@ -332,11 +392,16 @@ const AdvancedSearchPage = () => {
   const handleSearchSubmit = async (e) => {
     e.preventDefault();
 
-    // Auto-include any entered postcode that wasn't clicked "Add"
+    // Auto-include any entered postcode(s) (including comma-separated like "4211,4315,4216") that weren't clicked "Add"
     const activeZipCodes = [...zipCodes];
-    const trimmedInputZip = postCode.trim().toUpperCase();
-    if (trimmedInputZip && !activeZipCodes.includes(trimmedInputZip)) {
-      activeZipCodes.push(trimmedInputZip);
+    const enteredZips = postCode
+      .split(/[\s,;]+/)
+      .map((z) => z.trim().toUpperCase())
+      .filter(Boolean);
+    if (enteredZips.length > 0) {
+      enteredZips.forEach((z) => {
+        if (!activeZipCodes.includes(z)) activeZipCodes.push(z);
+      });
       setZipCodes(activeZipCodes);
       setPostCode("");
     }
@@ -411,8 +476,19 @@ const AdvancedSearchPage = () => {
   const labelClass = "block text-xs font-bold uppercase tracking-widest text-slate-400 mb-2";
 
   return (
-    <div style={{ background: "#02040a", color: "#e2e8f0" }} className="min-h-screen py-12">
+    <div style={{ background: "#02040a", color: "#e2e8f0" }} className="min-h-screen py-8">
       <div className="max-w-screen-2xl mx-auto px-8">
+        {authUser && (
+          <div className="mb-6">
+            <button
+              type="button"
+              onClick={() => navigate("/user-profile/profile")}
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 text-sm font-semibold transition"
+            >
+              ← Back to Dashboard
+            </button>
+          </div>
+        )}
         
         {/* Page Header */}
         <div className="mb-12">

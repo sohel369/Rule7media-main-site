@@ -6,6 +6,7 @@ import Notification from "../models/notification.model.js";
 import admin from "firebase-admin";
 import { io } from "../index.js";
 import sendPushNotification from "../firebase/firebaseAdmin.js";
+import { getEmailTransporter, getFromAddress } from "../utils/emailTransporter.js";
 
 // Create Budget Request - Goes to Admin First
 export const createBudgetRequest = async (req, res) => {
@@ -213,6 +214,79 @@ export const createBudgetRequest = async (req, res) => {
         notificationId: fleetOwnerNotification._id,
       });
     }
+
+    // Fire-and-forget anonymized email alerts to Admin AND Fleet Owner (identities strictly hidden)
+    setImmediate(async () => {
+      try {
+        const transporter = await getEmailTransporter();
+        const fromAddress = await getFromAddress();
+        const fleetOwnerEmail = populatedBudgetRequest?.fleetOwnerId?.email;
+        const adminEmails = [
+          ...new Set(
+            [
+              fromAddress,
+              process.env.ADMIN_NOTIFICATION_EMAIL,
+              ...(adminUsers || []).map((a) => a.email),
+            ].filter((e) => e && typeof e === "string" && e.includes("@") && !e.toLowerCase().endsWith("@admin.com"))
+          ),
+        ];
+        const adminTarget = adminEmails.length > 0 ? adminEmails.join(",") : fromAddress;
+        const mailTasks = [];
+
+        if (adminTarget) {
+          mailTasks.push(
+            transporter.sendMail({
+              from: fromAddress,
+              to: adminTarget,
+              subject: `New Budget Request (${anonymousRequestId}) — Admin Review Required`,
+              html: `
+                <div style="font-family: Arial, sans-serif; padding: 20px; color: #1e293b;">
+                  <h2 style="color: #e11d48;">New Advertiser Budget Request</h2>
+                  <p><strong>Reference ID:</strong> ${anonymousRequestId}</p>
+                  <p><strong>Fleet Auction:</strong> ${fleetAuction.company || "Fleet Auction"} (${fleetAuction.vehicleManufacturer || ""} ${fleetAuction.vehicleModel || ""})</p>
+                  <ul>
+                    <li><strong>Full Wrap:</strong> $${fullWrap}/m²</li>
+                    <li><strong>Both Sides:</strong> $${bothSides}/m²</li>
+                    <li><strong>One Side:</strong> $${oneSide}/m²</li>
+                    <li><strong>Rear Doors:</strong> $${rearDoors}/m²</li>
+                    <li><strong>Account Ref:</strong> ${accountNumber}</li>
+                    <li><strong>Note:</strong> ${query || "None"}</li>
+                  </ul>
+                  <p>Identities remain hidden from both parties until reviewed in Admin Panel → Budget Requests.</p>
+                </div>
+              `,
+            })
+          );
+        }
+
+        if (fleetOwnerEmail) {
+          mailTasks.push(
+            transporter.sendMail({
+              from: fromAddress,
+              to: fleetOwnerEmail,
+              subject: `New Anonymous Budget Proposal (${anonymousRequestId}) for Your Fleet Listing`,
+              html: `
+                <div style="font-family: Arial, sans-serif; padding: 20px; color: #1e293b;">
+                  <h2 style="color: #2563eb;">An Advertiser Proposed a Budget for Your Vehicle</h2>
+                  <p>An anonymous advertiser has submitted a budget proposal (Reference: <strong>${anonymousRequestId}</strong>) for your listing (${fleetAuction.vehicleManufacturer || ""} ${fleetAuction.vehicleModel || ""}):</p>
+                  <ul>
+                    <li><strong>Full Wrap:</strong> $${fullWrap}/m²</li>
+                    <li><strong>Both Sides:</strong> $${bothSides}/m²</li>
+                    <li><strong>One Side:</strong> $${oneSide}/m²</li>
+                    <li><strong>Rear Doors:</strong> $${rearDoors}/m²</li>
+                  </ul>
+                  <p>For privacy and platform protection, advertiser identity remains hidden. This request is currently under Admin review and will appear in your Fleet Dashboard → Budget Requests once approved.</p>
+                </div>
+              `,
+            })
+          );
+        }
+
+        await Promise.allSettled(mailTasks);
+      } catch (emailErr) {
+        console.warn("⚠️ Budget request email notification notice:", emailErr.message);
+      }
+    });
 
     return res.status(201).json({
       success: true,

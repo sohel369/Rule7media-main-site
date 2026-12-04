@@ -8,7 +8,10 @@ const RequestBudgetModal = ({ onClose }) => {
   const dispatch = useDispatch();
   const params = useParams();
   const { loading, success, error } = useSelector((state) => state.budget);
-  const [accountNumber, setaccountNumber] = useState("");
+  const { user } = useSelector((state) => state.auth);
+  const defaultAccountNumber =
+    user?.accountNumber || user?.stripeAccountId || user?._id || "";
+  const [accountNumber, setaccountNumber] = useState(defaultAccountNumber);
   const [query, setQuery] = useState("");
   const [pricing, setPricing] = useState({
     fullWrap: "",
@@ -17,7 +20,12 @@ const RequestBudgetModal = ({ onClose }) => {
     rearDoors: "",
   });
 
-  const { user } = useSelector((state) => state.auth);
+  useEffect(() => {
+    if (!accountNumber && defaultAccountNumber) {
+      setaccountNumber(defaultAccountNumber);
+    }
+  }, [defaultAccountNumber, accountNumber]);
+
   if (!user || !user._id) {
     toast.error("You must be logged in to submit a budget request.");
     return;
